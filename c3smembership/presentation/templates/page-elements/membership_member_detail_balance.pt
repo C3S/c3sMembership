@@ -8,12 +8,10 @@
     </tr>
     <tr>
         <?python
-            balance = 0
-            for year in range(15, 40):
-                balance += getattr(member, f'dues{year}_balance', 0)
-            balanced = (balance == 0.0)
-            negative_balance = (-balance < 0.0)
-            positive_balance = (-balance > 0.0)
+            balance = sum(d['balance'] or 0 for d in dues)
+            balanced = (balance == 0)
+            negative_balance = (-balance < 0)
+            positive_balance = (-balance > 0)
         ?>
         <th>Account balance</th>
         <th tal:condition="not balanced and negative_balance" class="alert alert-danger">
@@ -26,54 +24,10 @@
             ${-balance}
         </th>
     </tr>
-    <!-- vvv  please insert new years here  vvv -->
-    <tr>
-        <td>Membership dues 2026</td>
-        <td>${-member.dues26_balance}</td>
-    </tr>
-    <tr>
-        <td>Membership dues 2025</td>
-        <td>${-member.dues25_balance}</td>
-    </tr>
-    <tr>
-        <td>Membership dues 2024</td>
-        <td>${-member.dues24_balance}</td>
-    </tr>
-    <tr>
-        <td>Membership dues 2023</td>
-        <td>${-member.dues23_balance}</td>
-    </tr>
-    <tr>
-        <td>Membership dues 2022</td>
-        <td>${-member.dues22_balance}</td>
-    </tr>
-    <tr>
-        <td>Membership dues 2021</td>
-        <td>${-member.dues21_balance}</td>
-    </tr>
-    <tr>
-        <td>Membership dues 2020</td>
-        <td>${-member.dues20_balance}</td>
-    </tr>
-    <tr>
-        <td>Membership dues 2019</td>
-        <td>${-member.dues19_balance}</td>
-    </tr>
-    <tr>
-        <td>Membership dues 2018</td>
-        <td>${-member.dues18_balance}</td>
-    </tr>
-    <tr>
-        <td>Membership dues 2017</td>
-        <td>${-member.dues17_balance}</td>
-    </tr>
-    <tr>
-        <td>Membership dues 2016</td>
-        <td>${-member.dues16_balance}</td>
-    </tr>
-    <tr>
-        <td>Membership dues 2015</td>
-        <td>${-member.dues15_balance}</td>
+    <!-- one row per dues year (descending) -->
+    <tr tal:repeat="d dues">
+        <td>Membership dues ${d['year']}</td>
+        <td>${-(d['balance'] or 0)}</td>
     </tr>
 </table>
 </div>
