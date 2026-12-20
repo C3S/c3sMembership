@@ -10,7 +10,7 @@ from setuptools import setup, find_packages
 HERE = os.path.abspath(os.path.dirname(__file__))
 README = open(os.path.join(HERE, 'README.rst')).read()
 CHANGES = open(os.path.join(HERE, 'CHANGES.rst')).read()
-VERSION = open(os.path.join(HERE, 'VERSION')).read()
+VERSION = open(os.path.join(HERE, 'VERSION')).read().strip()
 
 REQUIRES = [
     'alembic',  # database schema migration
