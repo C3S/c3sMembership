@@ -192,6 +192,8 @@ FROM pyramid_${ENVIRONMENT}_compiled AS pyramid_compiled
 FROM pyramid AS server
 ARG UID
 ARG GID
+# remove the base venv first: COPY merges and would keep stale root-owned files
+RUN rm -rf /opt/venv
 COPY --chown=${UID}:${GID} --from=pyramid_compiled /opt/venv /opt/venv
 
 #--- base -> python -> compile -> DOCS ----------------------------------------
@@ -199,5 +201,7 @@ COPY --chown=${UID}:${GID} --from=pyramid_compiled /opt/venv /opt/venv
 FROM compile AS documentation
 ARG UID
 ARG GID
+# remove the base venv first: COPY merges and would keep stale root-owned files
+RUN rm -rf /opt/venv
 COPY --chown=${UID}:${GID} --from=pyramid_compiled /opt/venv /opt/venv
 
