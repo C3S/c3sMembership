@@ -4,7 +4,6 @@ Utilities for generating PDF and CSV files as well as sending emails.
 """
 
 import os
-import shutil
 import re
 import subprocess
 import tempfile
@@ -12,6 +11,7 @@ import time
 from collections.abc import Mapping
 
 from fdfgen import forge_fdf
+from pyramid.exceptions import ConfigurationError
 from pyramid_mailer.message import (
     Message,
     Attachment,
@@ -69,20 +69,21 @@ envsub_re = re.compile(r'\$\{([A-Z-_]*)\}')
 
 
 def get_dot_env(path=""):
-    """Reads the shared environment file and parses it into a dictionary."""
+    """
+    Reads the shared environment file and parses it into a dictionary.
+
+    The file is optional. Without it an empty dictionary is returned.
+    """
     if not path:
         path = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
-    source = os.path.join(path, ".env.example")
     target = os.path.join(path, ".env")
-    if not os.path.isfile(target):
-        shutil.copyfile(source, target)
-    assert os.path.isfile(target)
     env = {}
-    with open(target) as _file:
-        for line in _file:
-            match = env_re.match(line)
-            if match is not None:
-                env[match.group(1)] = match.group(2)
+    if os.path.isfile(target):
+        with open(target) as _file:
+            for line in _file:
+                match = env_re.match(line)
+                if match is not None:
+                    env[match.group(1)] = match.group(2)
     return replace_env_vars(env, env)
 
 
@@ -91,35 +92,44 @@ def replace_env_vars(dictionary, env):
     Substitues ${key} placeholders in dictionary with values in env dict.
 
     If a matching envvar exists, the placeholder is replaced with that envvar
-    instead.
+    instead. Empty envvars count as not set.
+
+    Raises:
+        ConfigurationError: There is no value for at least one placeholder.
     """
-    for key, val in dictionary.items():
-        if isinstance(val, Mapping):
-            replace_env_vars(val, env)
-        elif isinstance(val, list):
-            for i, item in enumerate(val):
-                if isinstance(item, str):
-                    for (match) in envsub_re.findall(item):
-                        dictionary[key][i] = os.path.expandvars(
-                            dictionary[key][i])
-                        dictionary[key][i] = dictionary[key][i].replace(
-                            '${%s}' % match, env[match])
-                        assert not (
-                            dictionary[key][i].startswith('${')
-                            and dictionary[key][i].endswith('}')
-                        ), f"envvar not found: {{ '{dictionary[key][i]}' }}"
-                    continue
-                replace_env_vars(item, env)
-        elif isinstance(val, str):
-            for (match) in envsub_re.findall(val):
-                dictionary[key] = os.path.expandvars(dictionary[key])
-                dictionary[key] = dictionary[key].replace(
-                    '${%s}' % match, env[match])
-                assert not (
-                    dictionary[key].startswith('${')
-                    and dictionary[key].endswith('}')
-                ), f"envvar not found: {{ '{key}': '{dictionary[key]}' }}"
+    missing = set()
+    _substitute(dictionary, env, missing)
+    if missing:
+        raise ConfigurationError(
+            'No value for: {}. Copy .env.example to .env and adjust it '
+            '(cp .env.example .env) or set environment variables.'.format(
+                ', '.join(sorted(missing))))
     return dictionary
+
+
+def _substitute(value, env, missing):
+    """
+    Substitutes placeholders in strings, also within dicts and lists.
+
+    Dicts and lists are changed in place. Names of placeholders without a value
+    are added to missing.
+    """
+    def lookup(match):
+        name = match.group(1)
+        replacement = os.environ.get(name) or env.get(name)
+        if not replacement:
+            missing.add(name)
+            return match.group(0)
+        return replacement
+
+    if isinstance(value, str):
+        return envsub_re.sub(lookup, value)
+    if isinstance(value, Mapping):
+        for key, item in value.items():
+            value[key] = _substitute(item, env, missing)
+    elif isinstance(value, list):
+        value[:] = [_substitute(item, env, missing) for item in value]
+    return value
 
 
 def generate_pdf(request, appstruct):

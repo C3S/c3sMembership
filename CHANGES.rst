@@ -4,6 +4,10 @@ Next version
 
 - Security: Harden login.
 
+- Security: ``.env`` is not created from ``.env.example`` any more if it is
+  missing. Environment variables alone are sufficient. The application does not
+  start if a required value is missing.
+
 - Remove the unused settings ``c3smembership.adminpass`` and
   ``c3smembership.adminlogin`` from the INI files.
 

@@ -64,7 +64,8 @@ Configure `/etc/hosts`:
 
     127.0.0.1   yes.test
 
-Copy and configure `.env` example file:
+Copy and configure `.env` example file, ensure to set especially all security relevant
+variables like `MEMBERSHIP_API_AUTH_TOKEN`:
 
     cp .env.example .env
     xdg-open .env

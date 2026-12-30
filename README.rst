@@ -106,6 +106,8 @@ Copy ``.env.example`` to ``.env`` and adjust the ``MEMBERSHIP_*`` values as need
 .. note::
    The variables in ``.env`` can also be set via envvars.
    Envvars have precedence over ``.env``.
+   ``.env`` is not created automatically. The application does not start if a
+   required value is missing.
 
 .. note::
    If you change the ``MEMBERSHIP_NOTIFICATION_SENDER_GPGID``, the public gpg key has
