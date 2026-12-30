@@ -4,6 +4,9 @@ Next version
 
 - Security: Harden login.
 
+- Remove the unused settings ``c3smembership.adminpass`` and
+  ``c3smembership.adminlogin`` from the INI files.
+
 - Security: Harden the login cookie. It is not accessible to JavaScript any
   more, is only sent via https if ``MEMBERSHIP_URL`` starts with ``https://``,
   and expires after two weeks of inactivity.
