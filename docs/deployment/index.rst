@@ -46,5 +46,13 @@ These lines can help you to make it use the wsgi file:
 
 
 Of course, you should run the production instance behind SSL.
+Set ``MEMBERSHIP_URL`` to the ``https://`` address. Only then, the login cookie
+is restricted to encrypted connections.
+
+The login cookie is signed with a random secret. It is generated on the first
+start and stored in the file configured as ``c3smembership.auth_secret_file``,
+by default ``auth_secret`` next to the database. Keep the file private. A backup
+is not necessary. To log out all staff members, delete the file and restart the
+application.
 
 Also review the settings in *production.ini*.

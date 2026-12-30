@@ -2,6 +2,12 @@ Next version
 ============
 
 
+- Security: Harden login.
+
+- Security: Harden the login cookie. It is not accessible to JavaScript any
+  more, is only sent via https if ``MEMBERSHIP_URL`` starts with ``https://``,
+  and expires after two weeks of inactivity.
+
 - i18n: Repair the extraction of translatable messages by upgrading Lingua.
   The translation commands are now documented in DOCKER.rst, replacing i18n.sh.
 

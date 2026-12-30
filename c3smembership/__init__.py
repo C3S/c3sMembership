@@ -5,7 +5,6 @@ This module holds the main method: config and route declarations
 
 import os
 
-from pyramid.authentication import AuthTktAuthenticationPolicy
 from pyramid.authorization import ACLAuthorizationPolicy
 from pyramid.config import Configurator
 from pyramid_beaker import session_factory_from_settings
@@ -14,7 +13,7 @@ from sqlalchemy import engine_from_config
 from c3smembership.data.model.base import Base
 from c3smembership.security import (
     Root,
-    groupfinder
+    create_authentication_policy,
 )
 
 from c3smembership.presentation.configuration.annual_report_config import \
@@ -84,9 +83,7 @@ def main(global_config, **settings):
     Base.metadata.bind = engine
 
     session_factory = session_factory_from_settings(settings)
-    authn_policy = AuthTktAuthenticationPolicy(
-        's0secret!!',
-        callback=groupfinder,)
+    authn_policy = create_authentication_policy(settings)
     authz_policy = ACLAuthorizationPolicy()
 
     config = Configurator(settings=settings,

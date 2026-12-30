@@ -43,3 +43,6 @@ results.xml
 .coveragerc
 
 .htpasswd
+
+# generated secret for signing the login cookie
+/auth_secret*
