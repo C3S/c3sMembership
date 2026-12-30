@@ -89,7 +89,7 @@
                 </th>
                 <th>Email</th>
                 <th>
-                    Dues 2026<br/>Invoice
+                    Dues ${latest_dues_year}<br/>Invoice
                 </th>
                 <th>
                     Certificate
