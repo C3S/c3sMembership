@@ -8,6 +8,11 @@ import deform
 
 from c3smembership.presentation.i18n import _
 
+CSV_EXAMPLE = (
+    'Datum;Gegenkonto Inhaber;Verwendungszwecke;Betrag;Rechnungscode\n'
+    '31.03.2026;James Musician;C3S-dues2026-0001, Mitglied Nr. 123;50,00;2026-0001'
+)
+
 # --- Validators --------------------------------------------------------------
 
 
@@ -35,6 +40,8 @@ class MassPaymentConfirmation(colander.Schema):
         colander.String(),
         title=_('Reference Codes'),
         oid='text',
-        widget=deform.widget.TextAreaWidget(),
+        widget=deform.widget.TextAreaWidget(
+            rows=5,
+            attributes={'placeholder': CSV_EXAMPLE}),
         validator=colander.Function(is_csv)
     )

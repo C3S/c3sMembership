@@ -31,6 +31,8 @@ Next version
 
 - Remove old top level files: .pylint.deactivated, .style.yapf, ci.sh and .vscode/.
 
+- Fix dues refactoring issues in mass payment confirmation.
+
 
 
 1.37

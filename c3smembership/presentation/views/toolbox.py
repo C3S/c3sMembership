@@ -44,10 +44,9 @@ def invoice_search_callback(request, result, appstruct):
     invoicecode = appstruct['invoicecode']
     if len(invoicecode) == 17:
         invoicecode = invoicecode[8:]
-    yy = invoicecode[2:4]
-    db_dues_invoice_no = getattr(C3sMember, f"dues{yy}_invoice_no")
+    year = int(invoicecode[:4])
     members = DBSession().query(C3sMember).where(
-        db_dues_invoice_no == int(invoicecode[5:]))
+        C3sMember.dues.any(year=year, invoice_no=int(invoicecode[5:])))
     if members.count() == 0:   # invoice code not found
         request.session.flash(
             f"Invoice number {invoicecode} not found. ",

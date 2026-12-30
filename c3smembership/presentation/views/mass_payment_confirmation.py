@@ -111,10 +111,10 @@ def mass_payment_confirmation(request):
                     f"Invoice number {csv_invoice_no} expected to match the "
                     "form 2345-6789. Manual confirmation necessary.")
                 continue
-            yy = csv_invoice_no[2:4]
-            db_dues_invoice_no = getattr(C3sMember, f"dues{yy}_invoice_no")
+            year = int(csv_invoice_no[:4])
             members = DBSession().query(C3sMember).where(
-                db_dues_invoice_no == int(csv_invoice_no[5:]))
+                C3sMember.dues.any(
+                    year=year, invoice_no=int(csv_invoice_no[5:])))
             if members.count() == 0:   # invoice code not found
                 outcome[-1]['message'] = (
                     f"Row number {row_number}: "
@@ -142,25 +142,23 @@ def mass_payment_confirmation(request):
             outcome[-1]['member_id'] = member.id
 
             # confirm payment
-            db_dues_paid = getattr(member, f"dues{yy}_paid")
-            outcome[-1]['db_dues_paid'] = db_dues_paid
-            db_dues_balance = getattr(member, f"dues{yy}_balance")
-            outcome[-1]['db_dues_balance'] = db_dues_balance
-            set_dues_payment = getattr(member, f"set_dues{yy}_payment")
-            if db_dues_paid:  # already paid?
+            dues = member.get_dues(year)
+            outcome[-1]['db_dues_paid'] = dues.paid
+            outcome[-1]['db_dues_balance'] = dues.balance
+            if dues.paid:  # already paid?
                 outcome[-1]['message'] = (
                     f"Row number {row_number}: "
                     f"Invoice number {csv_invoice_no} was already paid. "
                     "Manual investigation necessary."
                 )
                 continue
-            if db_dues_balance != Decimal(50) or amount != Decimal(50):
+            if dues.balance != Decimal(50) or amount != Decimal(50):
                 outcome[-1]['message'] = (
                     f"Row number {row_number}: "
                     f"Invoice number {csv_invoice_no} mass confirmation "
                     "currently can only handle amounts and balances of 50 €. "
                     "Manual confirmation necessary. (Dues in db is set to "
-                    f"{db_dues_balance}.)"
+                    f"{dues.balance}.)"
                 )
                 continue
 
@@ -177,7 +175,7 @@ def mass_payment_confirmation(request):
                 continue
 
             outcome[-1]['success'] = True
-            set_dues_payment(amount, date)
+            dues.set_payment(amount, date)
             outcome[-1]['message'] = (
                 f"Row number {row_number}: "
                 f"Invoice number {csv_invoice_no} confirmed. "
