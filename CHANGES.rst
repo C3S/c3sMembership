@@ -13,6 +13,8 @@ Next version
 - Upgrade pip packages eagerly to get the latest versions of all dependencies,
   including transitive ones, for most recent security fixes.
 
+- Remove old top level files: .pylint.deactivated, .style.yapf, ci.sh and .vscode/.
+
 
 
 1.37
