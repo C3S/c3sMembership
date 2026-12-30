@@ -5,9 +5,39 @@ debugpy==1.8.23
 pdbpp==0.12.1
   fancycompleter==0.11.1
     pyrepl==0.11.5
-  Pygments==2.21.0
+  Pygments==2.21.1
+pip_audit==2.10.1
+  CacheControl==0.15.0
+    filelock==4.7.0
+    msgpack==1.2.4
+    requests==2.34.2
+      certifi==2026.11.20
+      charset-normalizer==3.5.3
+      idna==3.22
+      urllib3==2.8.1
+  cyclonedx-python-lib==11.14.0
+    license-expression==30.4.4
+      boolean.py==5.0
+    packageurl-python==0.17.6
+    py-serializable==2.2.0
+      defusedxml==0.7.1
+    sortedcontainers==2.4.0
+    typing_extensions==4.16.0
+  packaging==26.4
+  pip_api==0.0.35
+  pip-requirements-parser==32.0.1
+    packaging==26.4
+    pyparsing==3.3.4
+  platformdirs==4.16.0
+  requests==2.34.2
+  rich==15.0.0
+    markdown-it-py==4.4.0
+      mdurl==0.1.2
+    Pygments==2.21.1
+  tomli==2.5.0
+  tomli_w==1.2.0
 pyramid_debugtoolbar==4.13
-  Pygments==2.21.0
+  Pygments==2.21.1
   pyramid==2.1
     hupper==1.12.1
     plaster==1.1.2
@@ -17,9 +47,9 @@ pyramid_debugtoolbar==4.13
     translationstring==1.4
     venusian==3.1.1
     WebOb==1.8.11
-    zope.deprecation==6.0
-    zope.interface==8.5
-  pyramid-mako==1.1.0
-    Mako==1.4.1
-      MarkupSafe==3.0.3
+    zope.deprecation==6.1
+    zope.interface==8.7
+  pyramid_mako==1.2
+    Mako==1.4.3
+      MarkupSafe==3.0.4
     pyramid==2.1

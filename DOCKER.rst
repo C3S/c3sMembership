@@ -137,6 +137,9 @@ Upgrade pip packages:
     # run tests
     docker compose run --rm tests
 
+    # check installed packages for known vulnerabilities
+    docker compose run --rm server pip-audit
+
     # push on staging
     membership@yes-staging STG % su membership
     cd ~

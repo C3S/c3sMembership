@@ -8,6 +8,11 @@ Next version
 
 - Replace pkg_resources in i18n with importlib.resources.
 
+- Add pip-audit to development setup and document usage in DOCKER.rst.
+
+- Upgrade pip packages eagerly to get the latest versions of all dependencies,
+  including transitive ones, for most recent security fixes.
+
 
 
 1.37

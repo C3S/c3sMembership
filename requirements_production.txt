@@ -1,8 +1,8 @@
 alembic==1.19.2
-  Mako==1.4.1
-    MarkupSafe==3.0.3
+  Mako==1.4.3
+    MarkupSafe==3.0.4
   SQLAlchemy==1.4.54
-    greenlet==3.5.5
+    greenlet==3.5.6
   typing_extensions==4.16.0
 babel==2.19.0
 bcrypt==5.1.0
@@ -17,17 +17,17 @@ cornice==6.1.0
     translationstring==1.4
     venusian==3.1.1
     WebOb==1.8.11
-    zope.deprecation==6.0
-    zope.interface==8.5
+    zope.deprecation==6.1
+    zope.interface==8.7
 deform==3.0.1
-  Chameleon==4.6.0
+  Chameleon==4.6.1
   colander==2.0
     iso8601==2.1.0
     translationstring==1.4
   iso8601==2.1.0
   peppercorn==0.6
   translationstring==1.4
-  zope.deprecation==6.0
+  zope.deprecation==6.1
 fdfgen==0.16.1
 lingua==1.5
   polib==1.2.0
@@ -46,10 +46,10 @@ pyramid_beaker==0.9
     translationstring==1.4
     venusian==3.1.1
     WebOb==1.8.11
-    zope.deprecation==6.0
-    zope.interface==8.5
+    zope.deprecation==6.1
+    zope.interface==8.7
 pyramid_chameleon==0.3
-  Chameleon==4.6.0
+  Chameleon==4.6.1
   pyramid==2.1
     hupper==1.12.1
     plaster==1.1.2
@@ -59,8 +59,8 @@ pyramid_chameleon==0.3
     translationstring==1.4
     venusian==3.1.1
     WebOb==1.8.11
-    zope.deprecation==6.0
-    zope.interface==8.5
+    zope.deprecation==6.1
+    zope.interface==8.7
 pyramid-mailer==0.15.1
   pyramid==2.1
     hupper==1.12.1
@@ -71,11 +71,11 @@ pyramid-mailer==0.15.1
     translationstring==1.4
     venusian==3.1.1
     WebOb==1.8.11
-    zope.deprecation==6.0
-    zope.interface==8.5
+    zope.deprecation==6.1
+    zope.interface==8.7
   repoze-sendmail==4.5
   transaction==5.1
-    zope.interface==8.5
+    zope.interface==8.7
 pyramid_tm==2.7
   pyramid==2.1
     hupper==1.12.1
@@ -86,19 +86,19 @@ pyramid_tm==2.7
     translationstring==1.4
     venusian==3.1.1
     WebOb==1.8.11
-    zope.deprecation==6.0
-    zope.interface==8.5
+    zope.deprecation==6.1
+    zope.interface==8.7
   transaction==5.1
-    zope.interface==8.5
+    zope.interface==8.7
 python-gnupg==0.5.7
 requests==2.34.2
   certifi==2026.11.20
-  charset-normalizer==3.5.1
-  idna==3.19
-  urllib3==2.7.0
+  charset-normalizer==3.5.3
+  idna==3.22
+  urllib3==2.8.1
 zope.sqlalchemy==4.2
   SQLAlchemy==1.4.54
-    greenlet==3.5.5
+    greenlet==3.5.6
   transaction==5.1
-    zope.interface==8.5
-  zope.interface==8.5
+    zope.interface==8.7
+  zope.interface==8.7

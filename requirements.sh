@@ -65,6 +65,7 @@ TESTING=(
 DEVELOPMENT=(
     debugpy
     pdbpp
+    pip-audit
     pyramid-debugtoolbar
 )
 EXCLUDE=(
@@ -79,7 +80,9 @@ EXCLUDE=(
 if [ "$1" == "--upgrade" ]; then
     # python -m venv /tmp/venv
     # source /tmp/venv/bin/activate
-    pip install --use-pep517 --upgrade -e . \
+    # Upgrade eagerly to get the latest versions of all dependencies,
+    # including transitive ones, for most recent security fixes.
+    pip install --use-pep517 --upgrade --upgrade-strategy eager -e . \
         ${PRODUCTION[*]} ${STAGING[*]} ${TESTING[*]} ${DEVELOPMENT[*]}
 fi
 
