@@ -1,3 +1,13 @@
+Next version
+============
+
+
+- Fix permissions issues when upgrading Docker images.
+
+- Upgrade dependencies.
+
+
+
 1.37
 ====
 

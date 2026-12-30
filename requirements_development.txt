@@ -1,12 +1,12 @@
 -r requirements_production.txt
 -r requirements_staging.txt
 -r requirements_testing.txt
-debugpy==1.8.22
+debugpy==1.8.23
 pdbpp==0.12.1
   fancycompleter==0.11.1
     pyrepl==0.11.5
   Pygments==2.21.0
-pyramid_debugtoolbar==4.12.1
+pyramid_debugtoolbar==4.13
   Pygments==2.21.0
   pyramid==2.1
     hupper==1.12.1

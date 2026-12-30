@@ -4,8 +4,8 @@ alembic==1.19.2
   SQLAlchemy==1.4.54
     greenlet==3.5.5
   typing_extensions==4.16.0
-babel==2.18.0
-bcrypt==5.0.0
+babel==2.19.0
+bcrypt==5.1.0
 colorama==0.4.6
 cornice==6.1.0
   pyramid==2.1

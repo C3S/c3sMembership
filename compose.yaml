@@ -85,7 +85,7 @@ services:
       SELENIUM_SCREENSHOTS: ${SELENIUM_SCREENSHOTS}
 
   browser:
-    image: selenium/standalone-chrome:4.54.0
+    image: selenium/standalone-chrome:4.55.0
     profiles:
       - testing
     volumes:
@@ -107,4 +107,3 @@ services:
       - .:/code
     environment:
       ENVIRONMENT: ${ENVIRONMENT}
-
