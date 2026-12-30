@@ -6,6 +6,8 @@ Next version
 
 - Upgrade dependencies.
 
+- Replace pkg_resources in i18n with importlib.resources.
+
 
 
 1.37
