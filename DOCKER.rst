@@ -190,6 +190,32 @@ Inspect screenshots of selenium tests:
 
     ls screenshots
 
+Update translations after changing translatable texts (see
+``docs/development/i18n.rst``):
+
+    # 1. extract messages into the template (.pot)
+    docker compose run --rm server pot-create \
+        -c c3smembership/locale/lingua.cfg \
+        -C TRANSLATORS: -w 80 --copyright-holder "C3S SCE" \
+        --package-name c3smembership --package-version "$(cat VERSION)" \
+        -o c3smembership/locale/c3smembership.pot c3smembership
+
+    # 2. merge the template into the language files (.po)
+    docker compose run --rm server pybabel update \
+        -D c3smembership -d c3smembership/locale \
+        -i c3smembership/locale/c3smembership.pot --previous -w 80
+
+    # translate new and fuzzy messages in
+    # c3smembership/locale/de/LC_MESSAGES/c3smembership.po
+
+    # 3. compile the language files (.mo) and restart the server
+    docker compose run --rm server pybabel compile \
+        -D c3smembership -d c3smembership/locale --statistics
+    docker compose restart server
+
+Run the steps one by one and check each for errors: merging a template from a
+failed extraction marks the existing translations as obsolete.
+
 Build docs:
 
     docker compose run --rm documentation

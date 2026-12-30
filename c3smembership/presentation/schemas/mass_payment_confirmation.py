@@ -19,7 +19,8 @@ def is_csv(value):
     csvhdrlen = len(csvhdr)
     if not value or len(value) < csvhdrlen or value[:csvhdrlen] != csvhdr:
         return _("Please paste a reduced Hibiscus CSV export "
-                 f"in the form {csvhdr} here.")
+                 "in the form ${header} here.",
+                 mapping={'header': csvhdr})
     return True
 
 

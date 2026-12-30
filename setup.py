@@ -20,8 +20,7 @@ REQUIRES = [
     'cornice',  # API tools
     'deform>=2.0.7',  # HTML forms from colander schemas
     'fdfgen',  # Filling PDF forms
-    # Stick to lingua 1.5 for now. TODO: learn to use 2.1/2.3
-    'lingua==1.5',  # Internationalization
+    'lingua>=4',  # Extraction of translatable messages (pot-create)
     'pyramid>=1.7',  # Web framework
     'pyramid_beaker',  # Create a Pyramid session factory from settings
     'pyramid_chameleon',  # Templating for Chameleon page templates
@@ -86,12 +85,4 @@ setup(
         [console_scripts]
         initialize_c3sMembership_db = c3smembership.scripts.initialize_db:main
     """,
-    # http://opkode.com/media/blog/
-    #        using-extract_messages-in-your-python-egg-with-a-src-directory
-    message_extractors={
-        'c3smembership': [
-            ('**.py', 'lingua_python', None),
-            ('**.pt', 'lingua_xml', None),
-        ]
-    },
 )

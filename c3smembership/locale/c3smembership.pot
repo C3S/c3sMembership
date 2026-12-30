@@ -1,1124 +1,1058 @@
-# Translations template for c3smembership.
-# Copyright (C) 2021 ORGANIZATION
-# This file is distributed under the same license as the c3smembership project.
-# FIRST AUTHOR <EMAIL@ADDRESS>, 2021.
 #
-#, fuzzy
+# German translations for c3sMembership.
+# See COPYRIGHT.rst for copyright and license.
 msgid ""
 msgstr ""
-"Project-Id-Version: c3smembership 1.31\n"
-"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2021-11-01 12:33+0100\n"
+"Project-Id-Version: c3smembership 1.37\n"
+"POT-Creation-Date: 2026-12-30 17:51+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: LANGUAGE\n"
 "MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=utf-8\n"
+"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Generated-By: Babel 1.3\n"
+"Generated-By: Lingua 4.16.2\n"
 
-#: c3smembership/utils.py:22
+#: ./c3smembership/utils.py:26
 msgid "Austria"
 msgstr ""
 
-#: c3smembership/utils.py:23
+#: ./c3smembership/utils.py:27
 msgid "Belgium"
 msgstr ""
 
-#: c3smembership/utils.py:24
+#: ./c3smembership/utils.py:28
 msgid "Bulgaria"
 msgstr ""
 
-#: c3smembership/utils.py:25
+#: ./c3smembership/utils.py:29
 msgid "Switzerland"
 msgstr ""
 
-#: c3smembership/utils.py:26
+#: ./c3smembership/utils.py:30
 msgid "Czech Republic"
 msgstr ""
 
-#: c3smembership/utils.py:27
+#: ./c3smembership/utils.py:31
 msgid "Germany"
 msgstr ""
 
-#: c3smembership/utils.py:28
+#: ./c3smembership/utils.py:32
 msgid "Denmark"
 msgstr ""
 
-#: c3smembership/utils.py:29
+#: ./c3smembership/utils.py:33
 msgid "Spain"
 msgstr ""
 
-#: c3smembership/utils.py:30
+#: ./c3smembership/utils.py:34
 msgid "Estonia"
 msgstr ""
 
-#: c3smembership/utils.py:31
+#: ./c3smembership/utils.py:35
 msgid "Finland"
 msgstr ""
 
-#: c3smembership/utils.py:32
+#: ./c3smembership/utils.py:36
 msgid "France"
 msgstr ""
 
-#: c3smembership/utils.py:33
+#: ./c3smembership/utils.py:37
 msgid "United Kingdom"
 msgstr ""
 
-#: c3smembership/utils.py:34
+#: ./c3smembership/utils.py:38
 msgid "Greece"
 msgstr ""
 
-#: c3smembership/utils.py:35
+#: ./c3smembership/utils.py:39
 msgid "Hungary"
 msgstr ""
 
-#: c3smembership/utils.py:36
+#: ./c3smembership/utils.py:40
 msgid "Croatia"
 msgstr ""
 
-#: c3smembership/utils.py:37
+#: ./c3smembership/utils.py:41
 msgid "Ireland"
 msgstr ""
 
-#: c3smembership/utils.py:38
+#: ./c3smembership/utils.py:42
 msgid "Iceland"
 msgstr ""
 
-#: c3smembership/utils.py:39
+#: ./c3smembership/utils.py:43
 msgid "Italy"
 msgstr ""
 
-#: c3smembership/utils.py:40
+#: ./c3smembership/utils.py:44
 msgid "Lithuania"
 msgstr ""
 
-#: c3smembership/utils.py:41
+#: ./c3smembership/utils.py:45
 msgid "Liechtenstein"
 msgstr ""
 
-#: c3smembership/utils.py:42
+#: ./c3smembership/utils.py:46
 msgid "Latvia"
 msgstr ""
 
-#: c3smembership/utils.py:43
+#: ./c3smembership/utils.py:47
 msgid "Luxembourg"
 msgstr ""
 
-#: c3smembership/utils.py:44
+#: ./c3smembership/utils.py:48
 msgid "Malta"
 msgstr ""
 
-#: c3smembership/utils.py:45
+#: ./c3smembership/utils.py:49
 msgid "Netherlands"
 msgstr ""
 
-#: c3smembership/utils.py:46
+#: ./c3smembership/utils.py:50
 msgid "Norway"
 msgstr ""
 
-#: c3smembership/utils.py:47
+#: ./c3smembership/utils.py:51
 msgid "Poland"
 msgstr ""
 
-#: c3smembership/utils.py:48
+#: ./c3smembership/utils.py:52
 msgid "Portugal"
 msgstr ""
 
-#: c3smembership/utils.py:49
+#: ./c3smembership/utils.py:53
 msgid "Slovakia"
 msgstr ""
 
-#: c3smembership/utils.py:50
+#: ./c3smembership/utils.py:54
 msgid "Slovenia"
 msgstr ""
 
-#: c3smembership/utils.py:51
+#: ./c3smembership/utils.py:55
 msgid "Sweden"
 msgstr ""
 
-#: c3smembership/utils.py:52
+#: ./c3smembership/utils.py:56
 msgid "other"
 msgstr ""
 
-#: c3smembership/utils.py:58
+#: ./c3smembership/utils.py:62
 msgid "Deutsch"
 msgstr ""
 
-#: c3smembership/utils.py:59
+#: ./c3smembership/utils.py:63
 msgid "Englisch"
 msgstr ""
 
-#: c3smembership/utils.py:60
+#: ./c3smembership/utils.py:64
 msgid "Français"
 msgstr ""
 
-#: c3smembership/utils.py:261
+#: ./c3smembership/utils.py:322
 msgid "[yes][ALERT] check the logs!"
 msgstr ""
 
-#: c3smembership/presentation/schemas/accountant_login.py:13
-msgid "Username"
-msgstr ""
-
-#: c3smembership/presentation/schemas/accountant_login.py:19
-#: c3smembership/presentation/templates/deform/checked_password.pt:8
-msgid "Password"
-msgstr ""
-
-#: c3smembership/presentation/schemas/dues.py:31
-msgid "Year to archive invoices of"
-msgstr ""
-
-#: c3smembership/presentation/schemas/dues.py:38
-msgid "Number of invoices to archive"
-msgstr ""
-
-#: c3smembership/presentation/schemas/dues.py:58
-#: c3smembership/presentation/schemas/dues.py:63
-msgid "Archive invoices"
-msgstr ""
-
-#: c3smembership/presentation/schemas/member.py:40
-msgid "Sorry, but we do not believe that the birthday you entered is correct."
-msgstr ""
-
-#: c3smembership/presentation/schemas/member.py:43
-msgid ""
-"Unfortunately, the membership application of an underaged person is currently"
-" not possible via our web form. Please send an email to office@c3s.cc."
-msgstr ""
-
-#: c3smembership/presentation/schemas/member.py:56
-msgid "First Name"
-msgstr ""
-
-#: c3smembership/presentation/schemas/member.py:61
-msgid "Last Name"
-msgstr ""
-
-#: c3smembership/presentation/schemas/member.py:66
-#: c3smembership/presentation/templates/pages/join_check_data.pt:46
-msgid "Email Address"
-msgstr ""
-
-#: c3smembership/presentation/schemas/member.py:72
-#: c3smembership/presentation/templates/pages/join_check_data.pt:47
-msgid "Address Line 1"
-msgstr ""
-
-#: c3smembership/presentation/schemas/member.py:77
-#: c3smembership/presentation/templates/pages/join_check_data.pt:48
-msgid "Address Line 2"
-msgstr ""
-
-#: c3smembership/presentation/schemas/member.py:81
-#: c3smembership/presentation/templates/pages/join_check_data.pt:49
-msgid "Postal Code"
-msgstr ""
-
-#: c3smembership/presentation/schemas/member.py:86
-#: c3smembership/presentation/templates/pages/join_check_data.pt:50
-msgid "City"
-msgstr ""
-
-#: c3smembership/presentation/schemas/member.py:91
-#: c3smembership/presentation/templates/pages/join_check_data.pt:51
-msgid "Country"
-msgstr ""
-
-#: c3smembership/presentation/schemas/member.py:99
-#: c3smembership/presentation/schemas/member.py:133
-#: c3smembership/presentation/templates/pages/join_check_data.pt:52
-msgid "Date of Birth"
-msgstr ""
-
-#: c3smembership/presentation/schemas/member.py:117
-msgid "Password (to protect access to your data)"
-msgstr ""
-
-#: c3smembership/presentation/schemas/member.py:118
-msgid ""
-"We need a password to protect your data. After verifying your email you will "
-"have to enter it."
-msgstr ""
-
-#: c3smembership/presentation/schemas/member.py:139
-msgid "Email Address Confirmed"
-msgstr ""
-
-#: c3smembership/presentation/schemas/member.py:142
-msgid "Yes, confirmed"
-msgstr ""
-
-#: c3smembership/presentation/schemas/member.py:143
-msgid "No, not confirmed"
-msgstr ""
-
-#: c3smembership/presentation/schemas/member.py:149
-msgid "Preferred Language"
-msgstr ""
-
-#: c3smembership/presentation/schemas/membership_listing.py:26
-msgid "${val} is later than today"
-msgstr ""
-
-#: c3smembership/presentation/schemas/membership_listing.py:68
-msgid "Date"
-msgstr ""
-
-#: c3smembership/presentation/schemas/membership_listing.py:80
-#: c3smembership/presentation/templates/deform/dateparts.pt:11
+#: ./c3smembership/presentation/templates/deform/dateparts.pt:11
+#: ./c3smembership/presentation/schemas/membership_listing.py:80
 msgid "Year"
 msgstr ""
 
-#: c3smembership/presentation/schemas/payment_list_filters.py:22
-msgid "From date"
-msgstr ""
-
-#: c3smembership/presentation/schemas/payment_list_filters.py:28
-msgid "To date"
-msgstr ""
-
-#: c3smembership/presentation/schemas/payment_list_filters.py:39
-msgid "Apply"
-msgstr ""
-
-#: c3smembership/presentation/schemas/payment_list_filters.py:40
-#: c3smembership/presentation/views/join.py:238
-#: c3smembership/presentation/views/login_logout.py:52
-#: c3smembership/presentation/views/membership_member_edit.py:418
-#: c3smembership/presentation/views/membership_member_new.py:142
-msgid "Reset"
-msgstr ""
-
-#: c3smembership/presentation/templates/deform/checked_password.pt:18
-msgid "Confirm Password"
-msgstr ""
-
-#: c3smembership/presentation/templates/deform/dateparts.pt:23
+#: ./c3smembership/presentation/templates/deform/dateparts.pt:23
 msgid "Month"
 msgstr ""
 
-#: c3smembership/presentation/templates/deform/dateparts.pt:35
+#: ./c3smembership/presentation/templates/deform/dateparts.pt:35
 msgid "Day"
 msgstr ""
 
-#: c3smembership/presentation/templates/deform/form.pt:29
+#: ./c3smembership/presentation/templates/deform/form.pt:29
 msgid "There was a problem with your submission"
 msgstr ""
 
-#: c3smembership/presentation/templates/deform/mapping.pt:13
+#: ./c3smembership/presentation/templates/deform/mapping.pt:13
 msgid "There was a problem with this section"
 msgstr ""
 
-#. Default: https://www.c3s.cc/en/contact-us/
-#: c3smembership/presentation/templates/page-base/frontend.pt:55
-msgid "footer-contact-href"
+#: ./c3smembership/presentation/templates/deform/checked_password.pt:15
+#: ./c3smembership/presentation/schemas/accountant_login.py:19
+msgid "Password"
 msgstr ""
 
-#. Default: Contact
-#: c3smembership/presentation/templates/page-base/frontend.pt:55
-msgid "footer-contact"
+#: ./c3smembership/presentation/templates/deform/checked_password.pt:25
+msgid "Confirm Password"
 msgstr ""
 
-#. Default: https://www.c3s.cc/en/impressum/
-#: c3smembership/presentation/templates/page-base/frontend.pt:61
-msgid "footer-imprint-href"
-msgstr ""
-
-#. Default: Imprint
-#: c3smembership/presentation/templates/page-base/frontend.pt:61
-msgid "footer-imprint"
-msgstr ""
-
-#. Default: https://www.c3s.cc/en/datenschutz/#dsgvo-membership
-#: c3smembership/presentation/templates/page-base/frontend.pt:67
-msgid "footer-privacy-href"
-msgstr ""
-
-#. Default: Data Privacy Statement
-#: c3smembership/presentation/templates/page-base/frontend.pt:67
-msgid "footer-privacy"
-msgstr ""
-
-#. Default: C3S Membership Application
-#: c3smembership/presentation/templates/pages/join_check_data.pt:9
-msgid "success-title"
+#. Default: C3S Membership Application: Check your email
+#: ./c3smembership/presentation/templates/pages/join_verification_email_sent.pt:9
+msgid "check-email-title"
 msgstr ""
 
 #. Default: 1. Enter data
-#: c3smembership/presentation/templates/pages/join_check_data.pt:11
-#: c3smembership/presentation/templates/pages/join_form.pt:71
-#: c3smembership/presentation/templates/pages/join_verification_email_sent.pt:13
-#: c3smembership/presentation/templates/pages/join_verify_email_address.pt:19
-#: c3smembership/presentation/templates/pages/join_verify_email_address.pt:57
+#: ./c3smembership/presentation/templates/pages/join_verification_email_sent.pt:15
+#: ./c3smembership/presentation/templates/pages/join_verify_email_address.pt:21
+#: ./c3smembership/presentation/templates/pages/join_verify_email_address.pt:59
+#: ./c3smembership/presentation/templates/pages/join_check_data.pt:13
+#: ./c3smembership/presentation/templates/pages/join_form.pt:73
 msgid "reg-process-enter-data"
 msgstr ""
 
 #. Default: 2. Check data
-#: c3smembership/presentation/templates/pages/join_check_data.pt:16
-#: c3smembership/presentation/templates/pages/join_form.pt:76
-#: c3smembership/presentation/templates/pages/join_verification_email_sent.pt:18
-#: c3smembership/presentation/templates/pages/join_verify_email_address.pt:24
-#: c3smembership/presentation/templates/pages/join_verify_email_address.pt:62
+#: ./c3smembership/presentation/templates/pages/join_verification_email_sent.pt:20
+#: ./c3smembership/presentation/templates/pages/join_verify_email_address.pt:26
+#: ./c3smembership/presentation/templates/pages/join_verify_email_address.pt:64
+#: ./c3smembership/presentation/templates/pages/join_check_data.pt:18
+#: ./c3smembership/presentation/templates/pages/join_form.pt:78
 msgid "reg-process-check-data"
 msgstr ""
 
 #. Default: 3. Verify email address
-#: c3smembership/presentation/templates/pages/join_check_data.pt:21
-#: c3smembership/presentation/templates/pages/join_form.pt:81
-#: c3smembership/presentation/templates/pages/join_verification_email_sent.pt:23
-#: c3smembership/presentation/templates/pages/join_verify_email_address.pt:29
-#: c3smembership/presentation/templates/pages/join_verify_email_address.pt:67
+#: ./c3smembership/presentation/templates/pages/join_verification_email_sent.pt:25
+#: ./c3smembership/presentation/templates/pages/join_verify_email_address.pt:31
+#: ./c3smembership/presentation/templates/pages/join_verify_email_address.pt:69
+#: ./c3smembership/presentation/templates/pages/join_check_data.pt:23
+#: ./c3smembership/presentation/templates/pages/join_form.pt:83
 msgid "reg-process-verify-email-address"
 msgstr ""
 
 #. Default: 4. Mail application form
-#: c3smembership/presentation/templates/pages/join_check_data.pt:26
-#: c3smembership/presentation/templates/pages/join_form.pt:86
-#: c3smembership/presentation/templates/pages/join_verification_email_sent.pt:28
-#: c3smembership/presentation/templates/pages/join_verify_email_address.pt:34
-#: c3smembership/presentation/templates/pages/join_verify_email_address.pt:72
+#: ./c3smembership/presentation/templates/pages/join_verification_email_sent.pt:30
+#: ./c3smembership/presentation/templates/pages/join_verify_email_address.pt:36
+#: ./c3smembership/presentation/templates/pages/join_verify_email_address.pt:74
+#: ./c3smembership/presentation/templates/pages/join_check_data.pt:28
+#: ./c3smembership/presentation/templates/pages/join_form.pt:88
 msgid "reg-process-mail-application-form"
 msgstr ""
 
+#. Default: An email was sent,
+#: ./c3smembership/presentation/templates/pages/join_verification_email_sent.pt:37
+msgid "check-email-headline"
+msgstr ""
+
+#. Default: You will receive an email from us with a link. In case you should
+#. not receive this email within the next few minutes and it also is not put to
+#. your SPAM folder then please contact office@c3s.cc.
+#: ./c3smembership/presentation/templates/pages/join_verification_email_sent.pt:42
+msgid "check-email-paragraph-check-email"
+msgstr ""
+
+#. Default: The email subject line will read:
+#: ./c3smembership/presentation/templates/pages/join_verification_email_sent.pt:49
+msgid "check-email-paragraph-check-email-hint"
+msgstr ""
+
+#. Default: C3S: confirm your email address and load your PDF
+#: ./c3smembership/presentation/templates/pages/join_verification_email_sent.pt:52
+msgid "check-email-paragraph-check-email-subject"
+msgstr ""
+
+#. Default: Join Cultural Commons Collecting Society (C3S)
+#. Default: Join the Cultural Commons Collecting Society (C3S)
+#: ./c3smembership/presentation/templates/pages/join_verify_email_address.pt:9
+#: ./c3smembership/presentation/templates/pages/join_form.pt:18
+msgid "join-form-title"
+msgstr ""
+
+#. Default: Get your PDF
+#: ./c3smembership/presentation/templates/pages/join_verify_email_address.pt:42
+msgid "get your pdf"
+msgstr ""
+
+#. Default: Please enter your password in order to verify your email address.
+#: ./c3smembership/presentation/templates/pages/join_verify_email_address.pt:43
+msgid "reg-email-verification-password-message"
+msgstr ""
+
+#. Default: Password
+#: ./c3smembership/presentation/templates/pages/join_verify_email_address.pt:48
+msgid "password"
+msgstr ""
+
+#. Default: Load your PDF
+#: ./c3smembership/presentation/templates/pages/join_verify_email_address.pt:80
+msgid "load-your-PDF"
+msgstr ""
+
+#. Default: Thank you for successfully verifying your email address. Please
+#. follow these steps in order to finish the membership application process:
+#: ./c3smembership/presentation/templates/pages/join_verify_email_address.pt:81
+msgid "load-pdf-follow-steps"
+msgstr ""
+
+#. Default: Download and print the membership application form.
+#: ./c3smembership/presentation/templates/pages/join_verify_email_address.pt:88
+msgid "load-pdf-download-form"
+msgstr ""
+
+#. Default: Some browsers and PDF viewers (or browser plugins) can cause
+#. problems loading and displaying your form. If you do *not* get a PDF download
+#. when clicking the following link, try *right-clicking* the link above and
+#. choose 'Save as...' and choose a location.
+#: ./c3smembership/presentation/templates/pages/join_verify_email_address.pt:99
+msgid "load-pdf-download-instructions"
+msgstr ""
+
+#. Default: Read the membership application form carefully.
+#: ./c3smembership/presentation/templates/pages/join_verify_email_address.pt:108
+msgid "load-pdf-read-form"
+msgstr ""
+
+#. Default: Sign the membership application form and don't forget to write city
+#. and date on it as well.
+#: ./c3smembership/presentation/templates/pages/join_verify_email_address.pt:111
+msgid "load-pdf-sign-form"
+msgstr ""
+
+#. Default: Send the signed membership application form to us via postal mail.
+#. The postal address is written on the form. Unfortunately, we cannot accept
+#. (digital) copies due to legal requirements. We need your original signature
+#. on physical paper.
+#: ./c3smembership/presentation/templates/pages/join_verify_email_address.pt:115
+msgid "load-pdf-send-form"
+msgstr ""
+
+#. Default: Transfer the money for your shares to us. The bank account and
+#. reference code are stated on the form.
+#: ./c3smembership/presentation/templates/pages/join_verify_email_address.pt:122
+msgid "load-pdf-send-money"
+msgstr ""
+
+#. Default: We will confirm receiving your membership application and money
+#. transfer each with a notification email. Afterwards, the administrative board
+#. will decide about your membership on its following meeting. Upon your
+#. acceptance you will be sent a membership certificate.
+#: ./c3smembership/presentation/templates/pages/join_verify_email_address.pt:127
+msgid "load-pdf-notification"
+msgstr ""
+
+#. Default: Month
+#: ./c3smembership/presentation/templates/pages/statistics.pt:100
+msgid "stats-dues-month"
+msgstr ""
+
+#. Default: Normal amount invoiced
+#: ./c3smembership/presentation/templates/pages/statistics.pt:101
+msgid "stats-dues-amount-invoiced-normal"
+msgstr ""
+
+#. Default: Reversal amount invoiced
+#: ./c3smembership/presentation/templates/pages/statistics.pt:102
+msgid "stats-dues-amount-invoiced-reversal"
+msgstr ""
+
+#. Default: Amount invoiced
+#: ./c3smembership/presentation/templates/pages/statistics.pt:103
+msgid "stats-dues-amount-invoiced"
+msgstr ""
+
+#. Default: Amount paid
+#: ./c3smembership/presentation/templates/pages/statistics.pt:104
+msgid "stats-dues-amount-paid"
+msgstr ""
+
+#. Default: Current amount invoiced
+#: ./c3smembership/presentation/templates/pages/statistics.pt:105
+msgid "stats-dues-amount-invoiced-current"
+msgstr ""
+
+#. Default: Current amount paid
+#: ./c3smembership/presentation/templates/pages/statistics.pt:106
+msgid "stats-dues-amount-paid-current"
+msgstr ""
+
+#. Default: Current balance
+#: ./c3smembership/presentation/templates/pages/statistics.pt:107
+msgid "stats-dues-amount-current"
+msgstr ""
+
+#. Default: Total
+#: ./c3smembership/presentation/templates/pages/statistics.pt:143
+msgid "stats-dues-sum"
+msgstr ""
+
+#. Default: C3S Membership Application
+#: ./c3smembership/presentation/templates/pages/join_check_data.pt:9
+msgid "success-title"
+msgstr ""
+
 #. Default: Your data we received
-#: c3smembership/presentation/templates/pages/join_check_data.pt:34
+#: ./c3smembership/presentation/templates/pages/join_check_data.pt:34
 msgid "success-headline-data-received"
 msgstr ""
 
 #. Default: What happens next: You need to check the information below to be
 #. correct, receive an email to verify your address, download the form with your
 #. data, print out the form, sign it and send it back to us.
-#: c3smembership/presentation/templates/pages/join_check_data.pt:37
+#: ./c3smembership/presentation/templates/pages/join_check_data.pt:37
 msgid "success-paragraph-thanks"
 msgstr ""
 
-#: c3smembership/presentation/templates/pages/join_check_data.pt:42
-#: c3smembership/presentation/views/join.py:221
-#: c3smembership/presentation/views/membership_member_edit.py:347
-#: c3smembership/presentation/views/membership_member_new.py:127
+#: ./c3smembership/presentation/templates/pages/join_check_data.pt:42
+#: ./c3smembership/presentation/views/join.py:211
+#: ./c3smembership/presentation/views/membership_member_new.py:127
+#: ./c3smembership/presentation/views/membership_member_edit.py:346
 msgid "Personal Data"
 msgstr ""
 
-#: c3smembership/presentation/templates/pages/join_check_data.pt:44
+#: ./c3smembership/presentation/templates/pages/join_check_data.pt:44
 msgid "(Real) First Name"
 msgstr ""
 
-#: c3smembership/presentation/templates/pages/join_check_data.pt:45
+#: ./c3smembership/presentation/templates/pages/join_check_data.pt:45
 msgid "(Real) Last Name"
 msgstr ""
 
-#: c3smembership/presentation/templates/pages/join_check_data.pt:54
-#: c3smembership/presentation/views/membership_member_edit.py:359
-#: c3smembership/presentation/views/membership_member_new.py:130
+#: ./c3smembership/presentation/templates/pages/join_check_data.pt:46
+#: ./c3smembership/presentation/schemas/member.py:66
+msgid "Email Address"
+msgstr ""
+
+#: ./c3smembership/presentation/templates/pages/join_check_data.pt:47
+#: ./c3smembership/presentation/schemas/member.py:72
+msgid "Address Line 1"
+msgstr ""
+
+#: ./c3smembership/presentation/templates/pages/join_check_data.pt:48
+#: ./c3smembership/presentation/schemas/member.py:77
+msgid "Address Line 2"
+msgstr ""
+
+#: ./c3smembership/presentation/templates/pages/join_check_data.pt:49
+#: ./c3smembership/presentation/schemas/member.py:81
+msgid "Postal Code"
+msgstr ""
+
+#: ./c3smembership/presentation/templates/pages/join_check_data.pt:50
+#: ./c3smembership/presentation/schemas/member.py:86
+msgid "City"
+msgstr ""
+
+#: ./c3smembership/presentation/templates/pages/join_check_data.pt:51
+#: ./c3smembership/presentation/schemas/member.py:91
+msgid "Country"
+msgstr ""
+
+#: ./c3smembership/presentation/templates/pages/join_check_data.pt:52
+#: ./c3smembership/presentation/schemas/member.py:99
+#: ./c3smembership/presentation/schemas/member.py:133
+msgid "Date of Birth"
+msgstr ""
+
+#: ./c3smembership/presentation/templates/pages/join_check_data.pt:54
+#: ./c3smembership/presentation/views/membership_member_new.py:130
+#: ./c3smembership/presentation/views/membership_member_edit.py:358
 msgid "Membership Requirements"
 msgstr ""
 
-#: c3smembership/presentation/templates/pages/join_check_data.pt:56
-#: c3smembership/presentation/views/membership_member_edit.py:260
+#: ./c3smembership/presentation/templates/pages/join_check_data.pt:56
+#: ./c3smembership/presentation/views/membership_member_edit.py:259
 msgid "Type of Membership"
 msgstr ""
 
-#: c3smembership/presentation/templates/pages/join_check_data.pt:57
+#: ./c3smembership/presentation/templates/pages/join_check_data.pt:57
 msgid "Member of other Collecting Society"
 msgstr ""
 
-#: c3smembership/presentation/templates/pages/join_check_data.pt:59
+#: ./c3smembership/presentation/templates/pages/join_check_data.pt:59
 msgid "Membership(s)"
 msgstr ""
 
-#: c3smembership/presentation/templates/pages/join_check_data.pt:62
-#: c3smembership/presentation/views/join.py:227
-#: c3smembership/presentation/views/membership_member_new.py:133
+#: ./c3smembership/presentation/templates/pages/join_check_data.pt:62
+#: ./c3smembership/presentation/views/join.py:217
+#: ./c3smembership/presentation/views/membership_member_new.py:133
 msgid "Shares"
 msgstr ""
 
-#: c3smembership/presentation/templates/pages/join_check_data.pt:64
-#: c3smembership/presentation/views/shares.py:86
+#: ./c3smembership/presentation/templates/pages/join_check_data.pt:64
+#: ./c3smembership/presentation/views/shares.py:86
 msgid "Number of Shares"
 msgstr ""
 
-#: c3smembership/presentation/templates/pages/join_check_data.pt:65
+#: ./c3smembership/presentation/templates/pages/join_check_data.pt:65
 msgid "Cost of Shares (50 € each)"
 msgstr ""
 
 #. Default: In case there are errors or you want to change details:
-#: c3smembership/presentation/templates/pages/join_check_data.pt:67
+#: ./c3smembership/presentation/templates/pages/join_check_data.pt:67
 msgid "success-paragraph-change-details"
 msgstr ""
 
-#. Default: If all information above is correct please verify your email address in
-#. the next step.
-#: c3smembership/presentation/templates/pages/join_check_data.pt:70
+#. Default: If all information above is correct please verify your email address
+#. in the next step.
+#: ./c3smembership/presentation/templates/pages/join_check_data.pt:70
 msgid "success-paragraph-all-correct"
 msgstr ""
 
 #. Default: Verify your email address
-#: c3smembership/presentation/templates/pages/join_check_data.pt:74
+#: ./c3smembership/presentation/templates/pages/join_check_data.pt:74
 msgid "success-headline-verify-email"
 msgstr ""
 
 #. Default: Click the button to have an email sent to your email address. Then
 #. check your email and use the link which we send you to get your membership
 #. application form. This needs to be printed out, signed, and sent back to us.
-#: c3smembership/presentation/templates/pages/join_check_data.pt:77
+#: ./c3smembership/presentation/templates/pages/join_check_data.pt:77
 msgid "success-paragraph-verify-email"
 msgstr ""
 
 #. Default: Back
-#: c3smembership/presentation/templates/pages/join_check_data.pt:86
+#: ./c3smembership/presentation/templates/pages/join_check_data.pt:89
 msgid "back-button"
 msgstr ""
 
 #. Default: Next
-#: c3smembership/presentation/templates/pages/join_check_data.pt:92
+#: ./c3smembership/presentation/templates/pages/join_check_data.pt:95
 msgid "next-button"
 msgstr ""
 
-#. Default: Join the Cultural Commons Collecting Society (C3S)
-#. Default: Join Cultural Commons Collecting Society (C3S)
-#: c3smembership/presentation/templates/pages/join_form.pt:18
-#: c3smembership/presentation/templates/pages/join_verify_email_address.pt:9
-msgid "join-form-title"
-msgstr ""
-
-#. Default: Application for Membership of the Cultural Commons Collecting Society
-#. SCE mit beschränkter Haftung (with limited liabilities) (C3S SCE)
-#: c3smembership/presentation/templates/pages/join_form.pt:38
+#. Default: Application for Membership of the Cultural Commons Collecting
+#. Society SCE mit beschränkter Haftung (with limited liabilities) (C3S SCE)
+#: ./c3smembership/presentation/templates/pages/join_form.pt:38
 msgid "join-form-headline"
 msgstr ""
 
 #. Default: Please fill out the form. Later, you need to check your email for a
 #. verification code.
-#: c3smembership/presentation/templates/pages/join_form.pt:43
+#: ./c3smembership/presentation/templates/pages/join_form.pt:43
 msgid "join-form-fill-verify-print-send"
 msgstr ""
 
 #. Default: Membership for private companies and institutions can be applied for
 #. using the following links:
-#: c3smembership/presentation/templates/pages/join_form.pt:47
+#: ./c3smembership/presentation/templates/pages/join_form.pt:47
 msgid "join-form-nonhumans-p"
 msgstr ""
 
 #. Default: Membership for Companies and Institutions
-#: c3smembership/presentation/templates/pages/join_form.pt:51
+#: ./c3smembership/presentation/templates/pages/join_form.pt:51
 msgid "join-form-nonhumans-linktext"
 msgstr ""
 
 #. Default: (German)
-#: c3smembership/presentation/templates/pages/join_form.pt:54
-#: c3smembership/presentation/templates/pages/join_form.pt:127
+#: ./c3smembership/presentation/templates/pages/join_form.pt:56
+#: ./c3smembership/presentation/templates/pages/join_form.pt:129
 msgid "join-form-statute-linktitle-de"
 msgstr ""
 
 #. Default: (English)
-#: c3smembership/presentation/templates/pages/join_form.pt:59
-#: c3smembership/presentation/templates/pages/join_form.pt:132
+#: ./c3smembership/presentation/templates/pages/join_form.pt:61
+#: ./c3smembership/presentation/templates/pages/join_form.pt:134
 msgid "join-form-statute-linktitle-en"
 msgstr ""
 
-#. Default: Should you not follow through with the application process and neither
-#. send us the form via postal service nor pay for the share(s), we will delete
-#. your data after 6 month at the latest.
-#: c3smembership/presentation/templates/pages/join_form.pt:65
+#. Default: Should you not follow through with the application process and
+#. neither send us the form via postal service nor pay for the share(s), we will
+#. delete your data after 6 month at the latest.
+#: ./c3smembership/presentation/templates/pages/join_form.pt:65
 msgid "join-form-delete"
 msgstr ""
 
 #. Default: The Fine Print
-#: c3smembership/presentation/templates/pages/join_form.pt:113
+#: ./c3smembership/presentation/templates/pages/join_form.pt:113
 msgid "join-form-headline-fine-print"
 msgstr ""
 
 #. Default: https://www.c3s.cc/en/about-us/manifesto/
-#: c3smembership/presentation/templates/pages/join_form.pt:117
+#: ./c3smembership/presentation/templates/pages/join_form.pt:117
 msgid "manifesto-link"
 msgstr ""
 
 #. Default: The Cultural Commons Manifesto
-#: c3smembership/presentation/templates/pages/join_form.pt:117
+#. Used in sentence: "${join-form-manifesto-title}"
+#: ./c3smembership/presentation/templates/pages/join_form.pt:121
 msgid "join-form-manifesto-title"
 msgstr ""
 
 #. Default: The C3S SCE Statute
-#: c3smembership/presentation/templates/pages/join_form.pt:126
+#: ./c3smembership/presentation/templates/pages/join_form.pt:126
 msgid "join-form-statute"
 msgstr ""
 
 #. Default: The Temporary Membership Dues Regulations
-#: c3smembership/presentation/templates/pages/join_form.pt:139
+#: ./c3smembership/presentation/templates/pages/join_form.pt:139
 msgid "join-form-dues-regulations"
 msgstr ""
 
 #. Default: (German)
-#: c3smembership/presentation/templates/pages/join_form.pt:142
+#: ./c3smembership/presentation/templates/pages/join_form.pt:144
 msgid "join-form-dues-regulations-linktitle-de"
 msgstr ""
 
 #. Default: (English)
-#: c3smembership/presentation/templates/pages/join_form.pt:147
+#: ./c3smembership/presentation/templates/pages/join_form.pt:149
 msgid "join-form-dues-regulations-linktitle-en"
 msgstr ""
 
-#. Default: C3S Membership Application: Check your email
-#: c3smembership/presentation/templates/pages/join_verification_email_sent.pt:9
-msgid "check-email-title"
+#. Default: https://www.c3s.cc/en/contact-us/
+#: ./c3smembership/presentation/templates/page-base/frontend.pt:59
+msgid "footer-contact-href"
 msgstr ""
 
-#. Default: An email was sent,
-#: c3smembership/presentation/templates/pages/join_verification_email_sent.pt:37
-msgid "check-email-headline"
+#. Default: Contact
+#: ./c3smembership/presentation/templates/page-base/frontend.pt:61
+msgid "footer-contact"
 msgstr ""
 
-#. Default: You will receive an email from us with a link. In case you should not
-#. receive this email within the next few minutes and it also is not put to your
-#. SPAM folder then please contact office@c3s.cc.
-#: c3smembership/presentation/templates/pages/join_verification_email_sent.pt:42
-msgid "check-email-paragraph-check-email"
+#. Default: https://www.c3s.cc/en/impressum/
+#: ./c3smembership/presentation/templates/page-base/frontend.pt:65
+msgid "footer-imprint-href"
 msgstr ""
 
-#. Default: The email subject line will read:
-#: c3smembership/presentation/templates/pages/join_verification_email_sent.pt:49
-msgid "check-email-paragraph-check-email-hint"
+#. Default: Imprint
+#: ./c3smembership/presentation/templates/page-base/frontend.pt:67
+msgid "footer-imprint"
 msgstr ""
 
-#. Default: C3S: confirm your email address and load your PDF
-#: c3smembership/presentation/templates/pages/join_verification_email_sent.pt:52
-msgid "check-email-paragraph-check-email-subject"
+#. Default: https://www.c3s.cc/en/datenschutz/#dsgvo-membership
+#: ./c3smembership/presentation/templates/page-base/frontend.pt:71
+msgid "footer-privacy-href"
 msgstr ""
 
-#. Default: Get your PDF
-#: c3smembership/presentation/templates/pages/join_verify_email_address.pt:42
-msgid "get your pdf"
+#. Default: Data Privacy Statement
+#: ./c3smembership/presentation/templates/page-base/frontend.pt:73
+msgid "footer-privacy"
 msgstr ""
 
-#. Default: Please enter your password in order to verify your email address.
-#: c3smembership/presentation/templates/pages/join_verify_email_address.pt:43
-msgid "reg-email-verification-password-message"
-msgstr ""
-
-#. Default: Password
-#: c3smembership/presentation/templates/pages/join_verify_email_address.pt:48
-msgid "password"
-msgstr ""
-
-#. Default: Load your PDF
-#: c3smembership/presentation/templates/pages/join_verify_email_address.pt:80
-msgid "load-your-PDF"
-msgstr ""
-
-#. Default: Thank you for successfully verifying your email address. Please follow
-#. these steps in order to finish the membership application process:
-#: c3smembership/presentation/templates/pages/join_verify_email_address.pt:81
-msgid "load-pdf-follow-steps"
-msgstr ""
-
-#. Default: Download and print the membership application form.
-#: c3smembership/presentation/templates/pages/join_verify_email_address.pt:88
-msgid "load-pdf-download-form"
-msgstr ""
-
-#. Default: Some browsers and PDF viewers (or browser plugins) can cause problems
-#. loading and displaying your form. If you do *not* get a PDF download when
-#. clicking the following link, try *right-clicking* the link above and choose
-#. 'Save as...' and choose a location.
-#: c3smembership/presentation/templates/pages/join_verify_email_address.pt:99
-msgid "load-pdf-download-instructions"
-msgstr ""
-
-#. Default: Read the membership application form carefully.
-#: c3smembership/presentation/templates/pages/join_verify_email_address.pt:108
-msgid "load-pdf-read-form"
-msgstr ""
-
-#. Default: Sign the membership application form and don't forget to write city and
-#. date on it as well.
-#: c3smembership/presentation/templates/pages/join_verify_email_address.pt:111
-msgid "load-pdf-sign-form"
-msgstr ""
-
-#. Default: Send the signed membership application form to us via postal mail. The
-#. postal address is written on the form. Unfortunately, we cannot accept (digital)
-#. copies due to legal requirements. We need your original signature on physical
-#. paper.
-#: c3smembership/presentation/templates/pages/join_verify_email_address.pt:115
-msgid "load-pdf-send-form"
-msgstr ""
-
-#. Default: Transfer the money for your shares to us. The bank account and
-#. reference code are stated on the form.
-#: c3smembership/presentation/templates/pages/join_verify_email_address.pt:122
-msgid "load-pdf-send-money"
-msgstr ""
-
-#. Default: We will confirm receiving your membership application and money
-#. transfer each with a notification email. Afterwards, the administrative board
-#. will decide about your membership on its following meeting. Upon your acceptance
-#. you will be sent a membership certificate.
-#: c3smembership/presentation/templates/pages/join_verify_email_address.pt:127
-msgid "load-pdf-notification"
-msgstr ""
-
-#. Default: 2015
-#: c3smembership/presentation/templates/pages/statistics.pt:89
-msgid "stats-dues-2015"
-msgstr ""
-
-#. Default: Month
-#: c3smembership/presentation/templates/pages/statistics.pt:93
-#: c3smembership/presentation/templates/pages/statistics.pt:157
-#: c3smembership/presentation/templates/pages/statistics.pt:221
-#: c3smembership/presentation/templates/pages/statistics.pt:285
-#: c3smembership/presentation/templates/pages/statistics.pt:349
-#: c3smembership/presentation/templates/pages/statistics.pt:413
-#: c3smembership/presentation/templates/pages/statistics.pt:477
-msgid "stats-dues-month"
-msgstr ""
-
-#. Default: Normal amount invoiced
-#: c3smembership/presentation/templates/pages/statistics.pt:94
-#: c3smembership/presentation/templates/pages/statistics.pt:158
-#: c3smembership/presentation/templates/pages/statistics.pt:222
-#: c3smembership/presentation/templates/pages/statistics.pt:286
-#: c3smembership/presentation/templates/pages/statistics.pt:350
-#: c3smembership/presentation/templates/pages/statistics.pt:414
-#: c3smembership/presentation/templates/pages/statistics.pt:478
-msgid "stats-dues-amount-invoiced-normal"
-msgstr ""
-
-#. Default: Reversal amount invoiced
-#: c3smembership/presentation/templates/pages/statistics.pt:95
-#: c3smembership/presentation/templates/pages/statistics.pt:159
-#: c3smembership/presentation/templates/pages/statistics.pt:223
-#: c3smembership/presentation/templates/pages/statistics.pt:287
-#: c3smembership/presentation/templates/pages/statistics.pt:351
-#: c3smembership/presentation/templates/pages/statistics.pt:415
-#: c3smembership/presentation/templates/pages/statistics.pt:479
-msgid "stats-dues-amount-invoiced-reversal"
-msgstr ""
-
-#. Default: Amount invoiced
-#: c3smembership/presentation/templates/pages/statistics.pt:96
-#: c3smembership/presentation/templates/pages/statistics.pt:160
-#: c3smembership/presentation/templates/pages/statistics.pt:224
-#: c3smembership/presentation/templates/pages/statistics.pt:288
-#: c3smembership/presentation/templates/pages/statistics.pt:352
-#: c3smembership/presentation/templates/pages/statistics.pt:416
-#: c3smembership/presentation/templates/pages/statistics.pt:480
-msgid "stats-dues-amount-invoiced"
-msgstr ""
-
-#. Default: Amount paid
-#: c3smembership/presentation/templates/pages/statistics.pt:97
-#: c3smembership/presentation/templates/pages/statistics.pt:161
-#: c3smembership/presentation/templates/pages/statistics.pt:225
-#: c3smembership/presentation/templates/pages/statistics.pt:289
-#: c3smembership/presentation/templates/pages/statistics.pt:353
-#: c3smembership/presentation/templates/pages/statistics.pt:417
-#: c3smembership/presentation/templates/pages/statistics.pt:481
-msgid "stats-dues-amount-paid"
-msgstr ""
-
-#. Default: Current amount invoiced
-#: c3smembership/presentation/templates/pages/statistics.pt:98
-#: c3smembership/presentation/templates/pages/statistics.pt:162
-#: c3smembership/presentation/templates/pages/statistics.pt:226
-#: c3smembership/presentation/templates/pages/statistics.pt:290
-#: c3smembership/presentation/templates/pages/statistics.pt:354
-#: c3smembership/presentation/templates/pages/statistics.pt:418
-#: c3smembership/presentation/templates/pages/statistics.pt:482
-msgid "stats-dues-amount-invoiced-current"
-msgstr ""
-
-#. Default: Current amount paid
-#: c3smembership/presentation/templates/pages/statistics.pt:99
-#: c3smembership/presentation/templates/pages/statistics.pt:163
-#: c3smembership/presentation/templates/pages/statistics.pt:227
-#: c3smembership/presentation/templates/pages/statistics.pt:291
-#: c3smembership/presentation/templates/pages/statistics.pt:355
-#: c3smembership/presentation/templates/pages/statistics.pt:419
-#: c3smembership/presentation/templates/pages/statistics.pt:483
-msgid "stats-dues-amount-paid-current"
-msgstr ""
-
-#. Default: Current balance
-#: c3smembership/presentation/templates/pages/statistics.pt:100
-#: c3smembership/presentation/templates/pages/statistics.pt:164
-#: c3smembership/presentation/templates/pages/statistics.pt:228
-#: c3smembership/presentation/templates/pages/statistics.pt:292
-#: c3smembership/presentation/templates/pages/statistics.pt:356
-#: c3smembership/presentation/templates/pages/statistics.pt:420
-#: c3smembership/presentation/templates/pages/statistics.pt:484
-msgid "stats-dues-amount-current"
-msgstr ""
-
-#. Default: Total
-#: c3smembership/presentation/templates/pages/statistics.pt:141
-#: c3smembership/presentation/templates/pages/statistics.pt:205
-#: c3smembership/presentation/templates/pages/statistics.pt:269
-#: c3smembership/presentation/templates/pages/statistics.pt:333
-#: c3smembership/presentation/templates/pages/statistics.pt:397
-#: c3smembership/presentation/templates/pages/statistics.pt:461
-#: c3smembership/presentation/templates/pages/statistics.pt:525
-msgid "stats-dues-sum"
-msgstr ""
-
-#. Default: 2016
-#: c3smembership/presentation/templates/pages/statistics.pt:153
-msgid "stats-dues-2016"
-msgstr ""
-
-#. Default: 2017
-#: c3smembership/presentation/templates/pages/statistics.pt:217
-msgid "stats-dues-2017"
-msgstr ""
-
-#. Default: 2018
-#: c3smembership/presentation/templates/pages/statistics.pt:281
-msgid "stats-dues-2018"
-msgstr ""
-
-#. Default: 2019
-#: c3smembership/presentation/templates/pages/statistics.pt:345
-msgid "stats-dues-2019"
-msgstr ""
-
-#. Default: 2020
-#: c3smembership/presentation/templates/pages/statistics.pt:409
-msgid "stats-dues-2020"
-msgstr ""
-
-#. Default: 2021
-#: c3smembership/presentation/templates/pages/statistics.pt:473
-msgid "stats-dues-2021"
-msgstr ""
-
-#: c3smembership/presentation/views/annual_report.py:69
-#: c3smembership/presentation/views/login_logout.py:51
-#: c3smembership/presentation/views/membership_member_edit.py:417
-#: c3smembership/presentation/views/membership_member_new.py:141
-#: c3smembership/presentation/views/shares.py:96
-msgid "Submit"
-msgstr ""
-
-#: c3smembership/presentation/views/annual_report.py:87
-#: c3smembership/presentation/views/join.py:262
-#: c3smembership/presentation/views/login_logout.py:63
-#: c3smembership/presentation/views/membership_member_edit.py:451
-#: c3smembership/presentation/views/membership_member_new.py:160
-#: c3smembership/presentation/views/shares.py:108
-msgid "Please note: There were errors, please check the form below."
-msgstr ""
-
-#: c3smembership/presentation/views/join.py:77
-#: c3smembership/presentation/views/membership_member_edit.py:240
-#: c3smembership/presentation/views/membership_member_new.py:52
+#: ./c3smembership/presentation/views/join.py:67
+#: ./c3smembership/presentation/views/membership_member_new.py:52
+#: ./c3smembership/presentation/views/membership_member_edit.py:239
 msgid "Yes"
 msgstr ""
 
-#: c3smembership/presentation/views/join.py:78
-#: c3smembership/presentation/views/membership_member_edit.py:241
-#: c3smembership/presentation/views/membership_member_new.py:53
+#: ./c3smembership/presentation/views/join.py:68
+#: ./c3smembership/presentation/views/membership_member_new.py:53
+#: ./c3smembership/presentation/views/membership_member_edit.py:240
 msgid "No"
 msgstr ""
 
-#: c3smembership/presentation/views/join.py:81
+#: ./c3smembership/presentation/views/join.py:71
 msgid "I want to become a ... (choose membership type, see C3S SCE statute §5)"
 msgstr ""
 
-#: c3smembership/presentation/views/join.py:83
+#: ./c3smembership/presentation/views/join.py:73
 msgid "choose the type of membership."
 msgstr ""
 
-#: c3smembership/presentation/views/join.py:88
+#: ./c3smembership/presentation/views/join.py:78
 msgid ""
 "FULL member. Full members have to be natural persons who register at least "
 "three works they created themselves with C3S. This applies to composers, "
 "lyricists and remixers. They get a vote."
 msgstr ""
 
-#: c3smembership/presentation/views/join.py:95
+#: ./c3smembership/presentation/views/join.py:85
 msgid ""
 "INVESTING member. Investing members can be natural or legal entities or "
-"private companies that do not register works with C3S. They do not get a "
-"vote, but may counsel."
+"private companies that do not register works with C3S. They do not get a vote,"
+" but may counsel."
 msgstr ""
 
-#: c3smembership/presentation/views/join.py:105
+#: ./c3smembership/presentation/views/join.py:95
 msgid "Currently, I am a member of (at least) one other collecting society."
 msgstr ""
 
-#: c3smembership/presentation/views/join.py:114
-msgid "If so, which one(s)? Please separate multiple collecting societies by comma."
+#: ./c3smembership/presentation/views/join.py:104
+msgid ""
+"If so, which one(s)? Please separate multiple collecting societies by comma."
 msgstr ""
 
-#: c3smembership/presentation/views/join.py:116
+#: ./c3smembership/presentation/views/join.py:106
 msgid ""
 "Please tell us which collecting societies you are a member of. If more than "
 "one, please separate them by comma."
 msgstr ""
 
-#: c3smembership/presentation/views/join.py:133
+#: ./c3smembership/presentation/views/join.py:123
 msgid ""
 "I want to buy the following number of Shares (50€ each, up to 3000€, see C3S "
 "statute §6)"
 msgstr ""
 
-#: c3smembership/presentation/views/join.py:136
+#: ./c3smembership/presentation/views/join.py:126
 msgid "You can choose any amount of shares between 1 and 60."
 msgstr ""
 
-#: c3smembership/presentation/views/join.py:144
+#: ./c3smembership/presentation/views/join.py:134
 msgid "You need at least one share of 50 €."
 msgstr ""
 
-#: c3smembership/presentation/views/join.py:145
+#: ./c3smembership/presentation/views/join.py:135
 msgid "You may choose 60 shares at most (3000 €)."
 msgstr ""
 
-#: c3smembership/presentation/views/join.py:165
+#: ./c3smembership/presentation/views/join.py:155
 msgid ""
 "I acknowledge that the statutes and membership dues regulations determine "
 "periodic contributions for full members."
 msgstr ""
 
-#: c3smembership/presentation/views/join.py:169
+#: ./c3smembership/presentation/views/join.py:159
 msgid ""
-"An electronic copy of the statute of the C3S SCE has been made available to "
-"me (see link below)."
+"An electronic copy of the statute of the C3S SCE has been made available to me"
+" (see link below)."
 msgstr ""
 
-#: c3smembership/presentation/views/join.py:172
+#: ./c3smembership/presentation/views/join.py:162
 msgid "You must confirm to have access to the statute."
 msgstr ""
 
-#: c3smembership/presentation/views/join.py:182
+#: ./c3smembership/presentation/views/join.py:172
 msgid ""
-"An electronic copy of the temporary membership dues regulations of the C3S "
-"SCE has been made available to me (see link below)."
+"An electronic copy of the temporary membership dues regulations of the C3S SCE"
+" has been made available to me (see link below)."
 msgstr ""
 
-#: c3smembership/presentation/views/join.py:186
-msgid "You must confirm to have access to the temporary membership dues regulations."
+#: ./c3smembership/presentation/views/join.py:176
+msgid ""
+"You must confirm to have access to the temporary membership dues regulations."
 msgstr ""
 
-#: c3smembership/presentation/views/join.py:196
+#: ./c3smembership/presentation/views/join.py:186
 msgid "Privacy"
 msgstr ""
 
-#: c3smembership/presentation/views/join.py:197
+#: ./c3smembership/presentation/views/join.py:187
 msgid ""
 "I hereby agree to my personal data entered in this form being stored and "
-"processed for the purpose of membership management. I have taken notice of "
-"the data privacy statement. https://www.c3s.cc/en/datenschutz/#dsgvo-"
-"membership (see link below)"
+"processed for the purpose of membership management. I have taken notice of the"
+" data privacy statement. https://www.c3s.cc/en/datenschutz/#dsgvo-membership "
+"(see link below)"
 msgstr ""
 
-#: c3smembership/presentation/views/join.py:224
+#: ./c3smembership/presentation/views/join.py:214
 msgid "Membership Data"
 msgstr ""
 
-#: c3smembership/presentation/views/join.py:230
+#: ./c3smembership/presentation/views/join.py:220
 msgid "Acknowledgement"
 msgstr ""
 
-#: c3smembership/presentation/views/join.py:239
+#: ./c3smembership/presentation/views/join.py:256
+#: ./c3smembership/presentation/views/login_logout.py:51
+#: ./c3smembership/presentation/views/membership_member_new.py:142
+#: ./c3smembership/presentation/views/membership_member_edit.py:417
+#: ./c3smembership/presentation/schemas/payment_list_filters.py:40
+msgid "Reset"
+msgstr ""
+
+#: ./c3smembership/presentation/views/join.py:257
 msgid "Next"
 msgstr ""
 
-#: c3smembership/presentation/views/join.py:274
+#: ./c3smembership/presentation/views/join.py:281
+#: ./c3smembership/presentation/views/shares.py:108
+#: ./c3smembership/presentation/views/login_logout.py:62
+#: ./c3smembership/presentation/views/membership_member_new.py:160
+#: ./c3smembership/presentation/views/membership_member_edit.py:450
+#: ./c3smembership/presentation/views/annual_report.py:87
+msgid "Please note: There were errors, please check the form below."
+msgstr ""
+
+#: ./c3smembership/presentation/views/join.py:293
 msgid ""
 "Please re-enter your password. For security reasons your password is not "
 "cached and therefore needs to be re-entered in case of validation issues."
 msgstr ""
 
-#: c3smembership/presentation/views/join.py:489
+#: ./c3smembership/presentation/views/join.py:506
 msgid ""
 "Not found. Check verification URL. If all seems right, please use the form "
 "again."
 msgstr ""
 
-#: c3smembership/presentation/views/join.py:504
+#: ./c3smembership/presentation/views/join.py:521
 msgid "Wrong Password!"
 msgstr ""
 
-#: c3smembership/presentation/views/join.py:548
+#: ./c3smembership/presentation/views/join.py:565
 msgid "Success. Load your PDF!"
 msgstr ""
 
-#: c3smembership/presentation/views/join.py:551
+#: ./c3smembership/presentation/views/join.py:568
 msgid "Please enter your password."
 msgstr ""
 
-#: c3smembership/presentation/views/membership_member_edit.py:115
-msgid "(Select)"
+#: ./c3smembership/presentation/views/toolbox.py:79
+#: ./c3smembership/presentation/views/toolbox.py:84
+msgid "Generate PDF"
 msgstr ""
 
-#: c3smembership/presentation/views/membership_member_edit.py:116
-msgid "Resignation"
+#: ./c3smembership/presentation/views/toolbox.py:90
+msgid "Confirm Payments"
 msgstr ""
 
-#: c3smembership/presentation/views/membership_member_edit.py:117
-msgid "Expulsion"
+#: ./c3smembership/presentation/views/toolbox.py:97
+msgid "Search"
 msgstr ""
 
-#: c3smembership/presentation/views/membership_member_edit.py:118
-msgid "Death"
+#: ./c3smembership/presentation/views/shares.py:90
+msgid "Date of Acquisition"
 msgstr ""
 
-#: c3smembership/presentation/views/membership_member_edit.py:119
-msgid "Bankruptcy"
+#: ./c3smembership/presentation/views/shares.py:96
+#: ./c3smembership/presentation/views/login_logout.py:50
+#: ./c3smembership/presentation/views/membership_member_new.py:141
+#: ./c3smembership/presentation/views/membership_member_edit.py:416
+#: ./c3smembership/presentation/views/annual_report.py:69
+msgid "Submit"
 msgstr ""
 
-#: c3smembership/presentation/views/membership_member_edit.py:120
-msgid "Winding-up"
-msgstr ""
-
-#: c3smembership/presentation/views/membership_member_edit.py:121
-msgid "Transfer of remaining shares"
-msgstr ""
-
-#: c3smembership/presentation/views/membership_member_edit.py:152
-msgid "Membership Accepted"
-msgstr ""
-
-#: c3smembership/presentation/views/membership_member_edit.py:157
-msgid "Membership Acceptance Date"
-msgstr ""
-
-#: c3smembership/presentation/views/membership_member_edit.py:161
-#: c3smembership/presentation/views/membership_member_edit.py:189
-#: c3smembership/presentation/views/membership_member_edit.py:206
-msgid "${val} is earlier than earliest date ${min}."
-msgstr ""
-
-#: c3smembership/presentation/views/membership_member_edit.py:162
-#: c3smembership/presentation/views/membership_member_edit.py:190
-#: c3smembership/presentation/views/membership_member_edit.py:207
-msgid "${val} is later than latest date ${max}."
-msgstr ""
-
-#: c3smembership/presentation/views/membership_member_edit.py:169
-msgid "Is Duplicate"
-msgstr ""
-
-#: c3smembership/presentation/views/membership_member_edit.py:174
-msgid "Duplicate Id"
-msgstr ""
-
-#: c3smembership/presentation/views/membership_member_edit.py:180
-msgid "Signature Received"
-msgstr ""
-
-#: c3smembership/presentation/views/membership_member_edit.py:185
-msgid "Signature reception date"
-msgstr ""
-
-#: c3smembership/presentation/views/membership_member_edit.py:197
-msgid "Payment Received"
-msgstr ""
-
-#: c3smembership/presentation/views/membership_member_edit.py:202
-msgid "Payment reception date"
-msgstr ""
-
-#: c3smembership/presentation/views/membership_member_edit.py:215
-msgid "Date of the loss of membership"
-msgstr ""
-
-#: c3smembership/presentation/views/membership_member_edit.py:223
-msgid "Type of membership loss"
-msgstr ""
-
-#: c3smembership/presentation/views/membership_member_edit.py:230
-msgid "Staff Comment: (255 letters)"
-msgstr ""
-
-#: c3smembership/presentation/views/membership_member_edit.py:242
-msgid "Unknwon"
-msgstr ""
-
-#: c3smembership/presentation/views/membership_member_edit.py:247
-msgid "Member Category"
-msgstr ""
-
-#: c3smembership/presentation/views/membership_member_edit.py:248
-msgid "Please choose the member category."
-msgstr ""
-
-#: c3smembership/presentation/views/membership_member_edit.py:251
-msgid "Person"
-msgstr ""
-
-#: c3smembership/presentation/views/membership_member_edit.py:252
-msgid "Legal Entity"
-msgstr ""
-
-#: c3smembership/presentation/views/membership_member_edit.py:261
-msgid "Please choose the type of membership."
-msgstr ""
-
-#: c3smembership/presentation/views/membership_member_edit.py:264
-msgid "Member"
-msgstr ""
-
-#: c3smembership/presentation/views/membership_member_edit.py:265
-msgid "Investing (non-user) member"
-msgstr ""
-
-#: c3smembership/presentation/views/membership_member_edit.py:266
-#: c3smembership/presentation/views/membership_member_new.py:54
+#: ./c3smembership/presentation/views/membership_member_new.py:54
+#: ./c3smembership/presentation/views/membership_member_edit.py:265
 msgid "Unknown"
 msgstr ""
 
-#: c3smembership/presentation/views/membership_member_edit.py:274
+#: ./c3smembership/presentation/views/membership_member_edit.py:114
+msgid "(Select)"
+msgstr ""
+
+#: ./c3smembership/presentation/views/membership_member_edit.py:115
+msgid "Resignation"
+msgstr ""
+
+#: ./c3smembership/presentation/views/membership_member_edit.py:116
+msgid "Expulsion"
+msgstr ""
+
+#: ./c3smembership/presentation/views/membership_member_edit.py:117
+msgid "Death"
+msgstr ""
+
+#: ./c3smembership/presentation/views/membership_member_edit.py:118
+msgid "Bankruptcy"
+msgstr ""
+
+#: ./c3smembership/presentation/views/membership_member_edit.py:119
+msgid "Winding-up"
+msgstr ""
+
+#: ./c3smembership/presentation/views/membership_member_edit.py:120
+msgid "Transfer of remaining shares"
+msgstr ""
+
+#: ./c3smembership/presentation/views/membership_member_edit.py:151
+msgid "Membership Accepted"
+msgstr ""
+
+#: ./c3smembership/presentation/views/membership_member_edit.py:156
+msgid "Membership Acceptance Date"
+msgstr ""
+
+#: ./c3smembership/presentation/views/membership_member_edit.py:160
+#: ./c3smembership/presentation/views/membership_member_edit.py:188
+#: ./c3smembership/presentation/views/membership_member_edit.py:205
+#, python-format
+msgid "${val} is earlier than earliest date ${min}."
+msgstr ""
+
+#: ./c3smembership/presentation/views/membership_member_edit.py:161
+#: ./c3smembership/presentation/views/membership_member_edit.py:189
+#: ./c3smembership/presentation/views/membership_member_edit.py:206
+#, python-format
+msgid "${val} is later than latest date ${max}."
+msgstr ""
+
+#: ./c3smembership/presentation/views/membership_member_edit.py:168
+msgid "Is Duplicate"
+msgstr ""
+
+#: ./c3smembership/presentation/views/membership_member_edit.py:173
+msgid "Duplicate Id"
+msgstr ""
+
+#: ./c3smembership/presentation/views/membership_member_edit.py:179
+msgid "Signature Received"
+msgstr ""
+
+#: ./c3smembership/presentation/views/membership_member_edit.py:184
+msgid "Signature reception date"
+msgstr ""
+
+#: ./c3smembership/presentation/views/membership_member_edit.py:196
+msgid "Payment Received"
+msgstr ""
+
+#: ./c3smembership/presentation/views/membership_member_edit.py:201
+msgid "Payment reception date"
+msgstr ""
+
+#: ./c3smembership/presentation/views/membership_member_edit.py:214
+msgid "Date of the loss of membership"
+msgstr ""
+
+#: ./c3smembership/presentation/views/membership_member_edit.py:222
+msgid "Type of membership loss"
+msgstr ""
+
+#: ./c3smembership/presentation/views/membership_member_edit.py:229
+msgid "Staff Comment: (255 letters)"
+msgstr ""
+
+#: ./c3smembership/presentation/views/membership_member_edit.py:241
+msgid "Unknwon"
+msgstr ""
+
+#: ./c3smembership/presentation/views/membership_member_edit.py:246
+msgid "Member Category"
+msgstr ""
+
+#: ./c3smembership/presentation/views/membership_member_edit.py:247
+msgid "Please choose the member category."
+msgstr ""
+
+#: ./c3smembership/presentation/views/membership_member_edit.py:250
+msgid "Person"
+msgstr ""
+
+#: ./c3smembership/presentation/views/membership_member_edit.py:251
+msgid "Legal Entity"
+msgstr ""
+
+#: ./c3smembership/presentation/views/membership_member_edit.py:260
+msgid "Please choose the type of membership."
+msgstr ""
+
+#: ./c3smembership/presentation/views/membership_member_edit.py:263
+msgid "Member"
+msgstr ""
+
+#: ./c3smembership/presentation/views/membership_member_edit.py:264
+msgid "Investing (non-user) member"
+msgstr ""
+
+#: ./c3smembership/presentation/views/membership_member_edit.py:273
 msgid "Member of a Collecting Society"
 msgstr ""
 
-#: c3smembership/presentation/views/membership_member_edit.py:282
+#: ./c3smembership/presentation/views/membership_member_edit.py:281
 msgid "Names of Collecting Societies"
 msgstr ""
 
-#: c3smembership/presentation/views/membership_member_edit.py:283
+#: ./c3smembership/presentation/views/membership_member_edit.py:282
 msgid "Please separate multiple collecting societies by comma."
 msgstr ""
 
-#: c3smembership/presentation/views/membership_member_edit.py:299
-#: c3smembership/presentation/views/membership_member_edit.py:302
+#: ./c3smembership/presentation/views/membership_member_edit.py:298
+#: ./c3smembership/presentation/views/membership_member_edit.py:301
 msgid "Date and type of membership loss must be set both or none."
 msgstr ""
 
-#: c3smembership/presentation/views/membership_member_edit.py:319
+#: ./c3smembership/presentation/views/membership_member_edit.py:318
 msgid "Date membership loss must be larger than membership acceptance date."
 msgstr ""
 
-#: c3smembership/presentation/views/membership_member_edit.py:337
+#: ./c3smembership/presentation/views/membership_member_edit.py:336
 msgid "Resignations are only allowed to the 31st of December of a year."
 msgstr ""
 
-#: c3smembership/presentation/views/membership_member_edit.py:350
+#: ./c3smembership/presentation/views/membership_member_edit.py:349
 msgid "Membership Bureaucracy"
 msgstr ""
 
-#: c3smembership/presentation/views/membership_member_edit.py:372
+#: ./c3smembership/presentation/views/membership_member_edit.py:371
 msgid ""
 "The membership loss type 'death' is only allowed for natural person members "
 "and not for legal entity members."
 msgstr ""
 
-#: c3smembership/presentation/views/membership_member_edit.py:393
+#: ./c3smembership/presentation/views/membership_member_edit.py:392
 msgid ""
-"The membership loss type 'winding-up' is only allowed for legal entity "
-"members and not for natural person members."
+"The membership loss type 'winding-up' is only allowed for legal entity members"
+" and not for natural person members."
 msgstr ""
 
-#: c3smembership/presentation/views/shares.py:90
-msgid "Date of Acquisition"
+#: ./c3smembership/presentation/schemas/invoice_search.py:20
+msgid "Invoice Code"
 msgstr ""
 
-#: c3smembership/presentation/views/toolbox.py:37
-#: c3smembership/presentation/views/toolbox.py:42
-msgid "Generate PDF"
+#: ./c3smembership/presentation/schemas/membership_listing.py:26
+#, python-format
+msgid "${val} is later than today"
 msgstr ""
 
+#: ./c3smembership/presentation/schemas/membership_listing.py:68
+msgid "Date"
+msgstr ""
+
+#: ./c3smembership/presentation/schemas/payment_list_filters.py:22
+msgid "From date"
+msgstr ""
+
+#: ./c3smembership/presentation/schemas/payment_list_filters.py:28
+msgid "To date"
+msgstr ""
+
+#: ./c3smembership/presentation/schemas/payment_list_filters.py:39
+msgid "Apply"
+msgstr ""
+
+#: ./c3smembership/presentation/schemas/mass_payment_confirmation.py:21
+#, python-format
+msgid "Please paste a reduced Hibiscus CSV export in the form ${header} here."
+msgstr ""
+
+#: ./c3smembership/presentation/schemas/mass_payment_confirmation.py:36
+msgid "Reference Codes"
+msgstr ""
+
+#: ./c3smembership/presentation/schemas/accountant_login.py:13
+msgid "Username"
+msgstr ""
+
+#: ./c3smembership/presentation/schemas/member.py:40
+msgid "Sorry, but we do not believe that the birthday you entered is correct."
+msgstr ""
+
+#: ./c3smembership/presentation/schemas/member.py:43
+msgid ""
+"Unfortunately, the membership application of an underaged person is currently "
+"not possible via our web form. Please send an email to office@c3s.cc."
+msgstr ""
+
+#: ./c3smembership/presentation/schemas/member.py:56
+msgid "First Name"
+msgstr ""
+
+#: ./c3smembership/presentation/schemas/member.py:61
+msgid "Last Name"
+msgstr ""
+
+#: ./c3smembership/presentation/schemas/member.py:117
+msgid "Password (to protect access to your data)"
+msgstr ""
+
+#: ./c3smembership/presentation/schemas/member.py:118
+msgid ""
+"We need a password to protect your data. After verifying your email you will "
+"have to enter it."
+msgstr ""
+
+#: ./c3smembership/presentation/schemas/member.py:139
+msgid "Email Address Confirmed"
+msgstr ""
+
+#: ./c3smembership/presentation/schemas/member.py:142
+msgid "Yes, confirmed"
+msgstr ""
+
+#: ./c3smembership/presentation/schemas/member.py:143
+msgid "No, not confirmed"
+msgstr ""
+
+#: ./c3smembership/presentation/schemas/member.py:149
+msgid "Preferred Language"
+msgstr ""
+
+#: ./c3smembership/presentation/schemas/dues.py:31
+msgid "Year to archive invoices of"
+msgstr ""
+
+#: ./c3smembership/presentation/schemas/dues.py:38
+msgid "Number of invoices to archive"
+msgstr ""
+
+#: ./c3smembership/presentation/schemas/dues.py:58
+#: ./c3smembership/presentation/schemas/dues.py:63
+msgid "Archive invoices"
+msgstr ""

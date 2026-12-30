@@ -21,34 +21,34 @@ out) uses three stages:
 All three components should go into the versioning system.
 
 After changing a template or python file which uses i18n it is necessary to
-update the translation files. This again consists of three steps:
+update the translation files. This again consists of three steps, the commands
+for which are listed in ``DOCKER.rst``:
 
-1. Refresh the translation template .pot
+1. Refresh the translation template .pot with ``pot-create``, which is part of
+   `Lingua <https://pypi.org/project/lingua/>`_. Its configuration in
+   ``c3smembership/locale/lingua.cfg`` assigns the page templates (``.pt``) to
+   the XML extractor.
 
-   .. code-block:: shell
-
-      $ env/bin/python setup.py extract_messages
-
-2. Refresh the language specific .po files
-
-   .. code-block:: shell
-
-      $ env/bin/python setup.py update_catalog
+2. Refresh the language specific .po files with ``pybabel update``.
 
    Now you can modify the language specific files and enter the values
-   for the newly created messages.
+   for the newly created messages. Check messages marked as ``fuzzy`` and
+   remove the mark, fuzzy translations are not compiled.
 
    Try POEdit, if you have never seen that before.
    It will even compile the .mo file when saving the .po file
 
-3. Finally, you need to recreate the binary file.
-
-   .. code-block:: shell
-
-      $ env/bin/python setup.py compile_catalog
+3. Finally, you need to recreate the binary file with ``pybabel compile``.
 
 The application needs to be restarted in order for the catalog changes to take
 effect.
+
+Messages must be string literals. Values which are only known at runtime are
+passed as placeholders, as f-strings cannot be extracted:
+
+.. code-block:: python
+
+   _('Please use the form ${header} here.', mapping={'header': header})
 
 i18n commits
 ------------

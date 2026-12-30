@@ -2,6 +2,9 @@ Next version
 ============
 
 
+- i18n: Repair the extraction of translatable messages by upgrading Lingua.
+  The translation commands are now documented in DOCKER.rst, replacing i18n.sh.
+
 - Fix permissions issues when upgrading Docker images.
 
 - Upgrade dependencies.
