@@ -1,0 +1,16 @@
+.. _sec_decisions:
+
+######################
+Architecture Decisions
+######################
+
+
+This chapter records the significant architecture decisions as architecture
+decision records (ADR). Each record describes one decision, its context and its
+consequences. See :ref:`adr-1` for how the records are used.
+
+
+.. toctree::
+   :maxdepth: 1
+
+   adr-1-record-architecture-decisions

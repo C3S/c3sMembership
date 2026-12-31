@@ -2,6 +2,8 @@ Next version
 ============
 
 
+- Introduce architecture decision records (ADR).
+
 - Prevent Java font cache from being written to docs.
 
 - Refactor to abstract base classes (ABC).

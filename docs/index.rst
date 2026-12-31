@@ -15,6 +15,7 @@ Contents:
    overview/index
    requirements/index
    design/index
+   decisions/index
    development/index
    code/index
    tests/index
