@@ -2,6 +2,8 @@ Next version
 ============
 
 
+- Prevent Java font cache from being written to docs.
+
 - Refactor to abstract base classes (ABC).
 
 - Remove explicit inheritance from object which is outdated in Python 3.

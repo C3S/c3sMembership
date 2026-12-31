@@ -107,3 +107,6 @@ services:
       - .:/code
     environment:
       ENVIRONMENT: ${ENVIRONMENT}
+      # The user has no home directory in the container. Without this setting
+      # Java writes its font cache into a directory named "?" within docs/.
+      JAVA_TOOL_OPTIONS: -Duser.home=/tmp
