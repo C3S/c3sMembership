@@ -3,13 +3,16 @@
 Post-processor for handling view call responses
 """
 
+from abc import ABC, abstractmethod
 
-class PostProcessor:
+
+class PostProcessor(ABC):
     """
     Post process view calls
     """
     # pylint: disable=too-few-public-methods
 
+    @abstractmethod
     def __call__(self, response, context, request):
         """
         Process view calls
@@ -20,7 +23,7 @@ class PostProcessor:
             context: The ``context`` passed to the view
             request: The ``pyramid.request.Request`` which the view handled
         """
-        raise NotImplementedError()
+        pass
 
 
 class MultiPostProcessor(PostProcessor):

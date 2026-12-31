@@ -3,6 +3,7 @@
 Dues calculators to determine the dues amount of a member.
 """
 
+from abc import ABC, abstractmethod
 from datetime import date
 
 from decimal import Decimal
@@ -25,13 +26,14 @@ class DuesCalculation:
         self.code = code
 
 
-class DuesCalculator:
+class DuesCalculator(ABC):
     """
     Abstract dues calculator base class
     """
 
     # pylint: disable=too-few-public-methods
 
+    @abstractmethod
     def calculate(self, member):
         """
         Calculates the dues for the member
@@ -44,10 +46,10 @@ class DuesCalculator:
             code (unicode): The code for the calculated dues.
             description (unicode): The description of the calculated dues.
         """
-        raise NotImplementedError()
+        pass
 
 
-class QuarterlyDuesCalculator:
+class QuarterlyDuesCalculator(DuesCalculator):
     """
     Calculator for quarterly dues for normal members
 

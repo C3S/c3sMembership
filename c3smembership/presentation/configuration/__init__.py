@@ -3,8 +3,10 @@
 Pyramid application configuration.
 """
 
+from abc import ABC, abstractmethod
 
-class Configuration:
+
+class Configuration(ABC):
     """
     Base class for Pyramid configuration
     """
@@ -26,6 +28,7 @@ class Configuration:
         for route in routes:
             self.config.add_route(route[0], route[1])
 
+    @abstractmethod
     def configure(self):
         """
         Add the configuration of the module to the Pyramid configuration.
@@ -34,4 +37,4 @@ class Configuration:
             config: The pyramid.config.Configurator object to which the routes
                 are added.
         """
-        raise NotImplementedError()
+        pass

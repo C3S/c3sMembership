@@ -6,23 +6,8 @@ Test the post_processing module
 from unittest import TestCase, mock
 
 from c3smembership.presentation.view_processing.post_processing import (
-    PostProcessor,
     MultiPostProcessor,
 )
-
-
-class TestPostProcessor(TestCase):
-    """
-    Test the PostProcessor class
-    """
-
-    def test_call(self):
-        """
-        Test the __call__ method
-        """
-        processor = PostProcessor()
-        with self.assertRaises(NotImplementedError):
-            processor(None, None, None)
 
 
 class TestMultiPostProcessor(TestCase):

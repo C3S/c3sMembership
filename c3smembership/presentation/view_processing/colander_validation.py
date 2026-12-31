@@ -4,6 +4,8 @@ Validate request GET, POST and url pattern matchdict data using a Colander
 schema
 """
 
+from abc import abstractmethod
+
 import colander
 
 from c3smembership.presentation.view_processing.pre_processing import \
@@ -58,17 +60,19 @@ class ColanderValidator(PreProcessor):
 
             return result
 
+    @abstractmethod
     def get_data(self, request):
         """
         Get the data to be validated using the schema
         """
-        raise NotImplementedError()
+        pass
 
+    @abstractmethod
     def set_data(self, request, data):
         """
         Set the validated data
         """
-        raise NotImplementedError()
+        pass
 
     @classmethod
     def _rename_nodes(cls, data, schema):

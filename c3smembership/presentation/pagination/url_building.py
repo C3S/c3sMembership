@@ -3,18 +3,21 @@
 Utilities for creating URLs.
 """
 
+from abc import ABC, abstractmethod
+
 from .pagination import (
     Pagination,
     Sorting,
 )
 
 
-class IUrlCreator:
+class IUrlCreator(ABC):
     # pylint: disable=too-few-public-methods
     """
     Interface of the url creator callable.
     """
 
+    @abstractmethod
     def __call__(self, pagination_request, route_url_kwargs=None):
         """
         Creates a url according to the pagination request and url parameters.
@@ -28,7 +31,7 @@ class IUrlCreator:
         Returns:
             The of for the pagination request.
         """
-        raise NotImplementedError()
+        pass
 
 
 class RequestUrlCreator(IUrlCreator):
@@ -69,7 +72,7 @@ class RequestUrlCreator(IUrlCreator):
         return self._request.route_url(self._route_name, **route_url_kwargs)
 
 
-class IUrlCreatorFactory:
+class IUrlCreatorFactory(ABC):
     # pylint: disable=too-few-public-methods
     """
     Factory to create instances of IUrlCreator. The factory is used to
@@ -77,6 +80,7 @@ class IUrlCreatorFactory:
     URLs to specific pages.
     """
 
+    @abstractmethod
     def __call__(self, request, route_name):
         """
         Creates a URL for the route name.
@@ -88,7 +92,7 @@ class IUrlCreatorFactory:
         Returns:
             A string representing the URL for the specified route name.
         """
-        raise NotImplementedError()
+        pass
 
 
 class RequestUrlCreatorFactory(IUrlCreatorFactory):

@@ -3,6 +3,7 @@
 Provides mocking classes for testing the pagination module.
 """
 
+from abc import ABC, abstractmethod
 
 from c3smembership.presentation.pagination import IContentSizeProvider
 from c3smembership.presentation.pagination.reading import (
@@ -129,18 +130,22 @@ class CallCounter:
         return self._call_counters[counter_name]
 
 
-class CallCallCounter(CallCounter):
+class CallCallCounter(CallCounter, ABC):
     # pylint: disable=too-few-public-methods
-
-    def __init__(self):
-        super(CallCallCounter, self).__init__()
+    """
+    Counts the calls of the object and delegates them to ``_call``.
+    """
 
     def __call__(self, *args, **kwargs):
         self._count_call()
-        self._call(*args, **kwargs)
+        return self._call(*args, **kwargs)
 
+    @abstractmethod
     def _call(self, *args, **kwargs):
-        raise NotImplementedError()
+        """
+        Handles the call and returns its result.
+        """
+        pass
 
 
 class ContentSizeProviderMock(CallCallCounter, IContentSizeProvider):
@@ -235,10 +240,15 @@ class PaginationReaderMock(IPaginationReader):
     def __init__(self, pagination):
         self._pagination = pagination
         self._call_count = 0
+        self._content_size = None
 
     def __call__(self, request, content_size):
         self._call_count += 1
+        self._content_size = content_size
         return self._pagination
+
+    def get_content_size(self):
+        return self._content_size
 
     @property
     def call_count(self):

@@ -3,13 +3,16 @@
 Pre-processor for handling view calls
 """
 
+from abc import ABC, abstractmethod
 
-class PreProcessor:
+
+class PreProcessor(ABC):
     """
     Pre process view calls
     """
     # pylint: disable=too-few-public-methods
 
+    @abstractmethod
     def __call__(self, context, request):
         """
         Process view calls
@@ -18,7 +21,7 @@ class PreProcessor:
             context: The ``context`` passed to the view
             request: The ``pyramid.request.Request`` which the view handled
         """
-        raise NotImplementedError()
+        pass
 
 
 class MultiPreProcessor(PreProcessor):

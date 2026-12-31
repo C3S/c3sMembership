@@ -13,22 +13,11 @@ from c3smembership.presentation.pagination.writing import (
     CookiePagingRequestWriter,
     CookieSortingWriter,
     DefaultPaginationRequestWriter,
-    IPaginationRequestWriter,
-    IPagingRequestWriter,
-    ISortingWriter,
 )
 from mocking import (
     ResponseMock,
     PropertyNamingMock,
 )
-
-
-class TestISortingWriter(TestCase):
-
-    def test_call(self):
-        writer = ISortingWriter()
-        with self.assertRaises(NotImplementedError):
-            writer('sorting')
 
 
 class CookieSortingWriterTest(TestCase):
@@ -71,14 +60,6 @@ class CookieSortingWriterTest(TestCase):
         self.assertEqual(response_mock.call_count(), 2)
 
 
-class IPagingRequestWriterTest(TestCase):
-
-    def test_call(self):
-        writer = IPagingRequestWriter()
-        with self.assertRaises(NotImplementedError):
-            writer('paging request')
-
-
 class CookiePagingRequestWriterTest(TestCase):
 
     def test_write(self):
@@ -99,14 +80,6 @@ class CookiePagingRequestWriterTest(TestCase):
         self.assertEqual(response_mock.get_cookie('page_number'), '3')
         self.assertEqual(response_mock.get_cookie('page_size'), '12')
         self.assertEqual(response_mock.call_count(), 2)
-
-
-class IPaginationRequestWriterTest(TestCase):
-
-    def test_call(self):
-        writer = IPaginationRequestWriter()
-        with self.assertRaises(NotImplementedError):
-            writer('request', 'pagination request')
 
 
 class DefaultPaginationRequestWriterTest(TestCase):

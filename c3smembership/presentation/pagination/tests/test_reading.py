@@ -7,8 +7,6 @@ from pyramid import testing
 from c3smembership.presentation.pagination.reading import (
     RequestPaginationReader,
     DefaultReader,
-    IPaginationReader,
-    IReader,
     RequestCookieReader,
     RequestMatchdictReader,
     RequestParamReader,
@@ -24,14 +22,6 @@ from mocking import (
     PropertyNamingMock,
     ValidatorMock,
 )
-
-
-class IReaderTest(TestCase):
-
-    def test_call(self):
-        reader = IReader()
-        with self.assertRaises(NotImplementedError):
-            reader()
 
 
 class RequestCookieReaderTest(TestCase):
@@ -115,14 +105,6 @@ class RequestParamReaderTest(TestCase):
         self.assertEqual(reader(), 'some_value')
         reader = RequestParamReader(request, 'test2')
         self.assertTrue(reader() is None)
-
-
-class IPaginationReaderTest(TestCase):
-
-    def test_call(self):
-        reader = IPaginationReader()
-        with self.assertRaises(NotImplementedError):
-            reader('request', 'content_size')
 
 
 class RequestPaginationReaderTest(TestCase):

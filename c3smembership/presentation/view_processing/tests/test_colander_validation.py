@@ -45,7 +45,7 @@ class TestColanderValidator(TestCase):
         """
         Test the ColanderValidator constructor
         """
-        validator = ColanderValidator('schema', 'error_handler')
+        validator = DummyColanderValidator('schema', 'error_handler')
         self.assertEqual(validator.schema, 'schema')
         self.assertEqual(validator.error_handler, 'error_handler')
 
@@ -167,22 +167,6 @@ class TestColanderValidator(TestCase):
         schema.bind.assert_called_with(request=request)
         schema_bind.deserialize.assert_called_with('get data')
         self.assertEqual(request.set_data, {'new node name': 'data'})
-
-    def test_get_data(self):
-        """
-        Test the get_data method
-        """
-        validator = ColanderValidator(None)
-        with self.assertRaises(NotImplementedError):
-            validator.get_data(None)
-
-    def test_set_data(self):
-        """
-        Test the set_data method
-        """
-        validator = ColanderValidator(None)
-        with self.assertRaises(NotImplementedError):
-            validator.set_data(None, None)
 
 
 class TestColanderMatchdictValidator(TestCase):

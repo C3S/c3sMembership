@@ -4,7 +4,6 @@
 
 from unittest import TestCase
 from c3smembership.presentation.pagination import (
-    IContentSizeProvider,
     includeme,
     is_pagination_route,
     make_pagination_route,
@@ -46,14 +45,6 @@ from mocking import (
     RouteMock,
     UrlCreatorFactoryMock,
 )
-
-
-class IContentSizeProviderTest(TestCase):
-
-    def test_call(self):
-        content_size_provider = IContentSizeProvider()
-        with self.assertRaises(NotImplementedError):
-            content_size_provider('request')
 
 
 class FunctionsTest(TestCase):
@@ -183,6 +174,7 @@ class PaginationContextFoundSubscriberTest(TestCase):
         subscriber(event)
         self.assertEqual(request.pagination, 'some pagination')
         self.assertEqual(pagination_reader.call_count, 1)
+        self.assertEqual(pagination_reader.get_content_size(), 100)
         self.assertEqual(content_size_provider_mock.call_count, 1)
         self.assertEqual(content_size_provider_mock.get_request(), request)
 

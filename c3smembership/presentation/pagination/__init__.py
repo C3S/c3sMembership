@@ -121,6 +121,8 @@ Example::
 #   template (configuring what to show: sorting, no sorting, etc.).
 # - Offer easy ways to indicate which column is sorted on in which direction.
 
+from abc import ABC, abstractmethod
+
 from .exceptions import PageNotFoundException
 from .property_naming import PropertyNaming
 from .reading import (
@@ -146,7 +148,7 @@ from pyramid.events import (
 )
 
 
-class IContentSizeProvider:
+class IContentSizeProvider(ABC):
     # pylint: disable=too-few-public-methods
     """
     Provides the content size for pagination.
@@ -185,6 +187,7 @@ class IContentSizeProvider:
             content_size_provider = DictionaryContentSizeProvider(my_dict)
     """
 
+    @abstractmethod
     def __call__(self, request):
         """
         Returns the content size for pagination.
@@ -192,7 +195,7 @@ class IContentSizeProvider:
         Args:
             request: The pyramid.request.Request object of the current request.
         """
-        raise NotImplementedError()
+        pass
 
 
 def is_pagination_route(request):

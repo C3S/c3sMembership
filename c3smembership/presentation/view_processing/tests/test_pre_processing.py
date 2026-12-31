@@ -6,23 +6,8 @@ Test the pre_processing module
 from unittest import TestCase, mock
 
 from c3smembership.presentation.view_processing.pre_processing import (
-    PreProcessor,
     MultiPreProcessor,
 )
-
-
-class TestpreProcessor(TestCase):
-    """
-    Test the preProcessor class
-    """
-
-    def test_call(self):
-        """
-        Test the __call__ method
-        """
-        processor = PreProcessor()
-        with self.assertRaises(NotImplementedError):
-            processor(None, None)
 
 
 class TestMultiPreProcessor(TestCase):

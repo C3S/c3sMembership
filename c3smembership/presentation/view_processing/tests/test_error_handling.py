@@ -6,25 +6,10 @@ Test the error_handling module
 from unittest import TestCase, mock
 
 from c3smembership.presentation.view_processing.error_handling import (
-    ErrorHandler,
     FlashCallbackErrorHandler,
     FlashErrorHandler,
     MultiErrorHandler,
 )
-
-
-class TestErrorHandler(TestCase):
-    """
-    Test the ErrorHandler class
-    """
-
-    def test_init(self):
-        """
-        Test the constructor
-        """
-        handler = ErrorHandler()
-        with self.assertRaises(NotImplementedError):
-            handler(None, None, None)
 
 
 class TestMultiErrorHandler(TestCase):

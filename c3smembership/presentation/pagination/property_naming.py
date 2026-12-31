@@ -4,45 +4,51 @@ Property namings are used in order to configure the names of parameters of
 route URLs.
 """
 
+from abc import ABC, abstractmethod
 
-class IPagingPropertyNaming:
+
+class IPagingPropertyNaming(ABC):
     """
     Provides names for the paging properties page number and page size.
     """
 
     @property
+    @abstractmethod
     def page_number_name(self):
         """
         The page number property name.
         """
-        raise NotImplementedError()
+        pass
 
     @property
+    @abstractmethod
     def page_size_name(self):
         """
         The page size property name.
         """
-        raise NotImplementedError()
+        pass
 
 
-class ISortingPropertyNaming:
+class ISortingPropertyNaming(ABC):
     """
     Provides names for the sorting properties sort property and sort direction.
     """
 
     @property
+    @abstractmethod
     def sort_property_name(self):
         """
         The sort property property name.
         """
-        raise NotImplementedError()
+        pass
 
     @property
+    @abstractmethod
     def sort_direction_name(self):
         """
         The sort direction property name.
         """
-        raise NotImplementedError()
+        pass
 
 
 class IPropertyNaming(IPagingPropertyNaming, ISortingPropertyNaming):

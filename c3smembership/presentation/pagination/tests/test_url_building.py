@@ -12,7 +12,6 @@ from c3smembership.presentation.pagination.pagination import (
 )
 from c3smembership.presentation.pagination.url_building import (
     IUrlCreator,
-    IUrlCreatorFactory,
     RequestUrlCreator,
     RequestUrlCreatorFactory,
     UrlBuilder,
@@ -24,14 +23,6 @@ from mocking import (
 from pyramid import testing
 from pyramid.testing import DummyRequest
 
-
-
-class IUrlCreatorTest(TestCase):
-
-    def test_create_url(self):
-        pagination_url_creator = IUrlCreator()
-        with self.assertRaises(NotImplementedError):
-            pagination_url_creator(None, None)
 
 
 class RequestUrlCreatorTest(TestCase):
@@ -75,14 +66,6 @@ class RequestUrlCreatorTest(TestCase):
                 Sorting('id', 'desc')))
         self.assertTrue(url.find('match_route/some_page') > 0)
         self.assertTrue(url.find('test=some_value') > 0)
-
-
-class IUrlCreatorFactoryTest(TestCase):
-
-    def test_call(self):
-        creator_factory = IUrlCreatorFactory()
-        with self.assertRaises(NotImplementedError):
-            creator_factory(None, None)
 
 
 class RequestUrlCreatorFactoryTest(TestCase):

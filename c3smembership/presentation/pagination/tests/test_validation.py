@@ -6,18 +6,9 @@ import unittest
 from c3smembership.presentation.pagination.validation import (
     DummyValidator,
     IntegerValidator,
-    IValidator,
     MinLengthValidator,
     RegexValidator,
 )
-
-
-class TestIValidator(unittest.TestCase):
-
-    def test_call(self):
-        validator = IValidator()
-        with self.assertRaises(NotImplementedError):
-            validator('some value')
 
 
 class TestDummyValidator(unittest.TestCase):

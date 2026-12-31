@@ -3,6 +3,8 @@
 Provides functionality for reading information in a flexible way.
 """
 
+from abc import ABC, abstractmethod
+
 from .exceptions import (
     PageNotFoundException
 )
@@ -19,7 +21,7 @@ from .validation import (
 )
 
 
-class IReader:
+class IReader(ABC):
     # pylint: disable=too-few-public-methods
     """
     Interface specifying a reader callable.
@@ -30,14 +32,15 @@ class IReader:
     Reader callables can also be explicitly declared as function.
     """
 
+    @abstractmethod
     def __call__(self):
         """
         Returns the read content.
         """
-        raise NotImplementedError()
+        pass
 
 
-class StrategyReader:
+class StrategyReader(IReader):
     # pylint: disable=too-few-public-methods
     """
     The strategy reader contains a list of readers and a valitator. It tries
@@ -201,7 +204,7 @@ class RequestCookieReader(IReader):
             return None
 
 
-class IPaginationReader:
+class IPaginationReader(ABC):
     # pylint: disable=too-few-public-methods
     """
     Interface specifying a pagination reader callable.
@@ -212,6 +215,7 @@ class IPaginationReader:
     Reader callables can also be explicitly declared as function.
     """
 
+    @abstractmethod
     def __call__(self, request, content_size):
         """
         Reads a pagination from a request.
@@ -229,7 +233,7 @@ class IPaginationReader:
             PageNotFoundException: In case the a valid pagination cannot be
                 read.
         """
-        raise NotImplementedError()
+        pass
 
 
 class RequestPaginationReader(IPaginationReader):

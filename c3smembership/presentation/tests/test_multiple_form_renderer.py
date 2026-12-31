@@ -127,20 +127,6 @@ class MockCallback(IFormValidationEvent):
         return self.__call_counter
 
 
-class TestIFormValidationEvent(unittest.TestCase):
-    """
-    Tests the IFormValidationEvent class.
-    """
-
-    def test_call(self):
-        """
-        Tests the call method of the IFormValidationEvent object.
-        """
-        event = IFormValidationEvent()
-        with self.assertRaises(NotImplementedError):
-            event(1, 2, 3)
-
-
 class TestMultipleFormRenderer(unittest.TestCase):
     """
     Tests the MultipleFormRenderer class.

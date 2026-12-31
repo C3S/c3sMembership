@@ -5,6 +5,7 @@ Handle membership dues
 # TODO: The business layer must use a data layer repository for data
 # manipulation instead of using the database session and records directly.
 
+from abc import ABC, abstractmethod
 from datetime import date
 from decimal import Decimal
 import random
@@ -27,6 +28,54 @@ class DuesNotApplicableError(ValueError):
     Dues are not applicable to the member
     """
     pass
+
+
+class InvoiceUrlCreator(ABC):
+    """
+    Create invoice URLs according to the presentation layer
+
+    The presentation layer knows how to create invoice URLs as it handles
+    these. With an implementation of the InvoiceUrlCreator the presentation
+    layer hands down the ability to create such an URL which can then be
+    included into emails.
+    """
+    # pylint: disable=too-few-public-methods
+    @abstractmethod
+    def __call__(self, year, member, invoice):
+        """
+        Create an invoice URL
+
+        Args:
+            year (int): The year of the invoice.
+            member (C3sMember): The member of the invoice.
+            invoice: The invoice for which the URL is created.
+
+        Returns:
+            A string representing the invoice URL.
+        """
+        pass
+
+
+class DuesEmailSender(ABC):
+    """
+    Send dues emails
+
+    The presentation layer knows how to send emails. With an implementation of
+    the DuesEmailSender the presentation layer hands down the ability to send
+    dues emails to the business layer.
+    """
+    # pylint: disable=too-few-public-methods
+    @abstractmethod
+    def __call__(self, recipient, subject, body):
+        """
+        Send a dues email
+
+        Args:
+            recipient (str): The recipient of the dues email
+            subject (str): The subject of the dues email
+            body (str): The body of the dues email
+        """
+        pass
 
 
 def calculate_dues_create_invoice(year, member):
@@ -153,8 +202,9 @@ def create_dues_invoice(year, member, dues_amount):
     return invoice
 
 
-def send_dues_invoice_email(year, member, invoice, invoice_url_creator,
-                            dues_email_sender):
+def send_dues_invoice_email(year, member, invoice,
+                            invoice_url_creator: InvoiceUrlCreator,
+                            dues_email_sender: DuesEmailSender):
     """
     Send the dues email depending on the membership type
 
@@ -206,7 +256,8 @@ def _get_dues_calculator(year):
     return QuarterlyDuesCalculator(Decimal('50'), year)
 
 
-def _create_dues_email_normal(year, member, invoice, invoice_url_creator):
+def _create_dues_email_normal(year, member, invoice,
+                              invoice_url_creator: InvoiceUrlCreator):
     """
     Create the dues email for normal members
     """
@@ -231,52 +282,6 @@ def _create_dues_email_investing(member):
         email_subject, email_body = \
             make_dues_invoice_investing_email(member)
     return email_subject, email_body
-
-
-class InvoiceUrlCreator:
-    """
-    Create invoice URLs according to the presentation layer
-
-    The presentation layer knows how to create invoice URLs as it handles
-    these. With an implementation of the InvoiceUrlCreator the presentation
-    layer hands down the ability to create such an URL which can then be
-    included into emails.
-    """
-    # pylint: disable=too-few-public-methods
-    def __call__(self, year, member, invoice):
-        """
-        Create an invoice URL
-
-        Args:
-            year (int): The year of the invoice.
-            member (C3sMember): The member of the invoice.
-            invoice: The invoice for which the URL is created.
-
-        Returns:
-            A string representing the invoice URL.
-        """
-        raise NotImplementedError()
-
-
-class DuesEmailSender:
-    """
-    Send dues emails
-
-    The presentation layer knows how to send emails. With an implementation of
-    the DuesEmailSender the presentation layer hands down the ability to send
-    dues emails to the business layer.
-    """
-    # pylint: disable=too-few-public-methods
-    def __call__(self, recipient, subject, body):
-        """
-        Send a dues email
-
-        Args:
-            recipient (str): The recipient of the dues email
-            subject (str): The subject of the dues email
-            body (str): The body of the dues email
-        """
-        raise NotImplementedError()
 
 
 def _get_year_invoice_number(year, member):

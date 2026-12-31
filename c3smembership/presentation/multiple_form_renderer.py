@@ -3,10 +3,12 @@
 Provides functionality to handle multiple forms on the same view.
 """
 
+from abc import ABC, abstractmethod
+
 from deform import ValidationFailure
 
 
-class IFormValidationEvent:
+class IFormValidationEvent(ABC):
     # pylint: disable=too-few-public-methods
     """
     Specifies the interface of a python callable for successful form
@@ -33,6 +35,7 @@ class IFormValidationEvent:
                     date=appstruct['date']))
     """
 
+    @abstractmethod
     def __call__(self, request, result, appstruct):
         """
         Handles the submitted form data after a successful form validation.
@@ -50,7 +53,7 @@ class IFormValidationEvent:
             modified result dictionary which possibly among other data contains
             the rendered forms.
         """
-        raise NotImplementedError()
+        pass
 
 
 class MultipleFormRenderer:

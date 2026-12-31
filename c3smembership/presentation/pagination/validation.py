@@ -3,15 +3,17 @@
 Validation utilities for reading pagination settings from sources.
 """
 
+from abc import ABC, abstractmethod
 import re
 
 
-class IValidator:
+class IValidator(ABC):
     # pylint: disable=too-few-public-methods
     """
     Interface for a validator callable.
     """
 
+    @abstractmethod
     def __call__(self, value):
         """
         Determines whether the value is valid.
@@ -22,7 +24,7 @@ class IValidator:
         Returns:
             True, if the value is valid, otherwise False.
         """
-        raise NotImplementedError()
+        pass
 
 
 class DummyValidator(IValidator):
@@ -64,7 +66,7 @@ class IntegerValidator(IValidator):
         return True
 
 
-class MinLengthValidator:
+class MinLengthValidator(IValidator):
     # pylint: disable=too-few-public-methods
     """
     Validates that the value has a minimum length.
@@ -94,7 +96,7 @@ class MinLengthValidator:
         return len(value) >= self.__min_length
 
 
-class RegexValidator:
+class RegexValidator(IValidator):
     # pylint: disable=too-few-public-methods
     """
     Validates that a value matched a specified regular expression.

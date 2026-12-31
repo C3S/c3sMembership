@@ -3,13 +3,16 @@
 Utilities for storing pagination settings.
 """
 
+from abc import ABC, abstractmethod
 
-class ISortingWriter:
+
+class ISortingWriter(ABC):
     # pylint: disable=too-few-public-methods
     """
     Writes sorting attributes.
     """
 
+    @abstractmethod
     def __call__(self, sorting):
         """
         Writes sorting information.
@@ -17,7 +20,7 @@ class ISortingWriter:
         Args:
             sorting: The sorting to be written.
         """
-        raise NotImplementedError()
+        pass
 
 
 class CookieSortingWriter(ISortingWriter):
@@ -53,12 +56,13 @@ class CookieSortingWriter(ISortingWriter):
             value=str(sorting.sort_property))
 
 
-class IPagingRequestWriter:
+class IPagingRequestWriter(ABC):
     # pylint: disable=too-few-public-methods
     """
     Writes paging request attributes.
     """
 
+    @abstractmethod
     def __call__(self, paging_request):
         """
         Writes the paging request attributes.
@@ -66,7 +70,7 @@ class IPagingRequestWriter:
         Args:
             paging_request: The paging request to be written.
         """
-        raise NotImplementedError()
+        pass
 
 
 class CookiePagingRequestWriter(IPagingRequestWriter):
@@ -103,12 +107,13 @@ class CookiePagingRequestWriter(IPagingRequestWriter):
             value=str(paging_request.page_size))
 
 
-class IPaginationRequestWriter:
+class IPaginationRequestWriter(ABC):
     # pylint: disable=too-few-public-methods
     """
     Writes pagination request information.
     """
 
+    @abstractmethod
     def __call__(self, request, pagination_request):
         """
         Writes the pagination request to the Pyramid request.
@@ -117,10 +122,10 @@ class IPaginationRequestWriter:
             request: The Pyramid request the pagination request is written to.
             pagination_request: The pagination request to be written.
         """
-        raise NotImplementedError()
+        pass
 
 
-class DefaultPaginationRequestWriter:
+class DefaultPaginationRequestWriter(IPaginationRequestWriter):
     # pylint: disable=too-few-public-methods
     """
     Writes pagination request information.

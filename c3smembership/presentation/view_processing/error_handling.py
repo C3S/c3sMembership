@@ -3,15 +3,18 @@
 Error handler for Colander validation
 """
 
+from abc import ABC, abstractmethod
+
 from pyramid.httpexceptions import HTTPFound
 
 
-class ErrorHandler:
+class ErrorHandler(ABC):
     """
     Handle validation errors
     """
     # pylint: disable=too-few-public-methods
 
+    @abstractmethod
     def __call__(self, request, schema, errors):
         """
         Handle validation errors
@@ -25,7 +28,7 @@ class ErrorHandler:
             If other than None the value is passed to Pyramid instead of the
             view's result.
         """
-        raise NotImplementedError()
+        pass
 
 
 class MultiErrorHandler(ErrorHandler):

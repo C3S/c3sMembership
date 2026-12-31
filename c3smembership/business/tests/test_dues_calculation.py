@@ -8,23 +8,8 @@ from decimal import Decimal
 from unittest import TestCase, mock
 
 from c3smembership.business.dues_calculation import (
-    DuesCalculator,
     QuarterlyDuesCalculator,
 )
-
-
-class DuesCalculatorTest(TestCase):
-    """
-    Test the abstract dues calculator base class
-    """
-
-    def test_calculate(self):
-        """
-        Test the calculate method
-        """
-        calculator = DuesCalculator()
-        with self.assertRaises(NotImplementedError):
-            calculator.calculate(None)
 
 
 class QuarterlyDuesCalculatorTest(TestCase):
