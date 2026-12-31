@@ -71,7 +71,7 @@ def main(global_config, **settings):
     Create a Pyramid WSGI application
     """
     # to debug warnings, start pserve with PYTHONWARNINGS=default,
-    # check filterwarnings in pylint.ini and uncomment the following line
+    # check filterwarnings in pytest.ini and uncomment the following line
     # debug_warnings()
 
     # replace ${} placeholders in settings with .env/envvar values
