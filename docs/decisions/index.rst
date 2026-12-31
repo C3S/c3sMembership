@@ -14,3 +14,4 @@ consequences. See :ref:`adr-1` for how the records are used.
    :maxdepth: 1
 
    adr-1-record-architecture-decisions
+   adr-2-hexagonal-architecture-around-the-domain-model

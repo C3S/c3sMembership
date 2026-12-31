@@ -2,6 +2,8 @@ Next version
 ============
 
 
+- ADR-2: Hexagonal Architecture Around the Domain Model is accepted.
+
 - Introduce architecture decision records (ADR).
 
 - Prevent Java font cache from being written to docs.

@@ -751,14 +751,28 @@ Patterns
 --------
 
 
-The application is (being) implemented as a layered application [MS_AAG2]_ spread across three main layers:
+The application is being migrated to an architecture with an independent domain
+model at its core. It follows the ideas of hexagonal and clean architecture:
 
-- Presentation layer: Provides the user frontend
-- Business layer: Implements the business logic
-- Data layer: Provides abstracted access to the data model
+- Domain model (``domain``): Defines the entities and the rules which always
+  apply
+- Application layer (``application``): Implements the use cases and defines the
+  interfaces it needs, such as repositories
+- Persistence layer (``persistence``): Implements the repositories using
+  SQLAlchemy
+- External services (``external_services``): Implements the access to email,
+  GnuPG, LaTeX and others
+- Presentation layer (``presentation``): Provides the user frontend
+- Composition (``composition``): Creates and connects the parts at startup
 
-The data layer uses the repository pattern ([MF_PoEE_Rep]_, [MSDN_DP_Rep]_) to
-abstract the data access.
+Dependencies point towards the domain model. The reasons and the exact rules
+are described in :ref:`sec_decisions`.
+
+The parts which have not been migrated yet are implemented as a layered
+application [MS_AAG2]_ in which the business layer (``business``) depends on
+the data layer (``data``). The data layer uses the repository pattern
+([MF_PoEE_Rep]_, [MSDN_DP_Rep]_) to abstract the data access. The component
+diagram below shows this state.
 
 
 
@@ -843,6 +857,52 @@ Components
   - Sphinx [Sphinx]_
   - Graphviz [Graphviz]_, [Sphinx-Graphviz]_ 
   - PlantUML [PlantUML]_
+
+
+.. _sec_runtime_view:
+
+------------
+Runtime View
+------------
+
+
+The runtime view shows how the parts of the application interact. It describes
+the intended state according to :ref:`adr-2`. The dependencies in the source
+code are shown there.
+
+At startup ``composition`` creates the implementation of a port and passes it
+to the use case. From then on the use case works with the implementation without
+knowing it.
+
+.. uml::
+   :caption: Startup using the example of the general assembly.
+
+   participant composition
+   participant "repository\n(persistence)" as repository
+   participant "use case\n(application)" as use_case
+
+   composition -> repository ** : create
+   composition -> use_case ** : create(repository)
+
+When handling a request the view only calls the use case.
+
+.. uml::
+   :caption: Creating a general assembly.
+
+   actor Staff
+   participant "view\n(presentation)" as view
+   participant "use case\n(application)" as use_case
+   participant "entity\n(domain)" as entity
+   participant "repository\n(persistence)" as repository
+   database Database
+
+   Staff -> view : submit form
+   view -> use_case : create_general_assembly(...)
+   use_case -> entity ** : create
+   use_case -> repository : add_general_assembly(entity)
+   repository -> Database : store
+   use_case --> view
+   view --> Staff : show result
 
 
 ====
