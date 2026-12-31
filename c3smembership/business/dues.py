@@ -233,7 +233,7 @@ def _create_dues_email_investing(member):
     return email_subject, email_body
 
 
-class InvoiceUrlCreator(object):
+class InvoiceUrlCreator:
     """
     Create invoice URLs according to the presentation layer
 
@@ -258,7 +258,7 @@ class InvoiceUrlCreator(object):
         raise NotImplementedError()
 
 
-class DuesEmailSender(object):
+class DuesEmailSender:
     """
     Send dues emails
 

@@ -6,7 +6,7 @@ Provides tools for handling tex files.
 import re
 
 
-class TexTools(object):
+class TexTools:
     """
     Provides tools for handling tex files.
     """

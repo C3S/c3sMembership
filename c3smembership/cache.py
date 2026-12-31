@@ -38,7 +38,7 @@ from datetime import (
 import hashlib
 
 
-class CacheWrapper(object):
+class CacheWrapper:
     """
     The cache wrapper
     """
@@ -73,7 +73,7 @@ def default_duration_provider():
     return timedelta(hours=4)
 
 
-class Cache(object):
+class Cache:
     """
     Cache decorator
     """

@@ -5,7 +5,7 @@ Provides payment information.
 
 
 # pylint: disable=too-few-public-methods
-class PaymentInformation(object):
+class PaymentInformation:
     """
     Provides payment information.
     """

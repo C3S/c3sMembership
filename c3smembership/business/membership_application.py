@@ -17,7 +17,7 @@ _make_signature_confirmation_email = make_signature_confirmation_email
 _send_message = send_message
 
 
-class MembershipApplication(object):
+class MembershipApplication:
     """
     Provides functionality for the membership application process.
     """

@@ -128,7 +128,7 @@ class BatchInvitePost(colander.MappingSchema):
         pre_processor=colander.Range(min=1))
 
 
-class GeneralAssemblyFormFactory(object):
+class GeneralAssemblyFormFactory:
     """
     Factory creating general assembly Deform forms
     """

@@ -19,7 +19,7 @@ from .validation import (
 )
 
 
-class IReader(object):
+class IReader:
     # pylint: disable=too-few-public-methods
     """
     Interface specifying a reader callable.
@@ -37,7 +37,7 @@ class IReader(object):
         raise NotImplementedError()
 
 
-class StrategyReader(object):
+class StrategyReader:
     # pylint: disable=too-few-public-methods
     """
     The strategy reader contains a list of readers and a valitator. It tries
@@ -201,7 +201,7 @@ class RequestCookieReader(IReader):
             return None
 
 
-class IPaginationReader(object):
+class IPaginationReader:
     # pylint: disable=too-few-public-methods
     """
     Interface specifying a pagination reader callable.

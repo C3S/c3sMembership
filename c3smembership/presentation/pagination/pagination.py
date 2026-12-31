@@ -7,7 +7,7 @@ information. They are independent of Pyramid.
 from .exceptions import PageNotFoundException
 
 
-class PagingRequest(object):
+class PagingRequest:
     """
     Provides information about paging request, i.e. the request of a particular
     page. This paging request is used to store information about the page which
@@ -301,7 +301,7 @@ class PagingIterator(Paging):
             raise StopIteration()
 
 
-class Sorting(object):
+class Sorting:
     """
     Contains sorting information.
 
@@ -333,7 +333,7 @@ class Sorting(object):
         return self.__sort_direction
 
 
-class PaginationRequest(object):
+class PaginationRequest:
     """
     Provides pagination request information which consists of a paging request
     and sorting.

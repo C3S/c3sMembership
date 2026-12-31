@@ -23,7 +23,7 @@ from c3smembership.data.model.base.group import Group
 from c3smembership.data.model.base.staff import Staff
 
 
-class MailerDummy(object):
+class MailerDummy:
 
     def __init__(self):
         self._email = None
@@ -35,7 +35,7 @@ class MailerDummy(object):
         return self._email
 
 
-class GetMailerDummy(object):
+class GetMailerDummy:
 
     def __init__(self):
         self._mailer = MailerDummy()
@@ -44,7 +44,7 @@ class GetMailerDummy(object):
         return self._mailer
 
 
-class DateTimeDummy(object):
+class DateTimeDummy:
 
     def __init__(self, now):
         self._now = now

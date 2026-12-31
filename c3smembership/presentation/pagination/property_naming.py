@@ -5,7 +5,7 @@ route URLs.
 """
 
 
-class IPagingPropertyNaming(object):
+class IPagingPropertyNaming:
     """
     Provides names for the paging properties page number and page size.
     """
@@ -25,7 +25,7 @@ class IPagingPropertyNaming(object):
         raise NotImplementedError()
 
 
-class ISortingPropertyNaming(object):
+class ISortingPropertyNaming:
     """
     Provides names for the sorting properties sort property and sort direction.
     """

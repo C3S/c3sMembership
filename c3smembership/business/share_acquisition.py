@@ -4,7 +4,7 @@ Handles share acquisitions.
 """
 
 
-class ShareAcquisition(object):
+class ShareAcquisition:
     """
     Handles share acquisitions.
     """

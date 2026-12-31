@@ -2,6 +2,8 @@ Next version
 ============
 
 
+- Remove explicit inheritance from object which is outdated in Python 3.
+
 - Security: Harden login.
 
 - Security: ``.env`` is not created from ``.env.example`` any more if it is

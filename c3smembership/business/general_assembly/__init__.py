@@ -8,7 +8,7 @@ from datetime import date
 from c3smembership.business.general_assembly.entities import GeneralAssembly
 
 
-class GeneralAssemblyInvitation(object):
+class GeneralAssemblyInvitation:
     """
     Handle general assembly invitation business logic
     """

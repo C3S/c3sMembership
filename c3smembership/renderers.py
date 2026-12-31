@@ -3,7 +3,7 @@ import csv
 from .gnupg_encrypt import encrypt_with_gnupg
 
 
-class CSVRenderer(object):
+class CSVRenderer:
     def __init__(self, info):
         pass
 

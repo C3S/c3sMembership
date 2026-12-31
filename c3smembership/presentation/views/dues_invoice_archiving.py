@@ -31,7 +31,7 @@ class AlreadyStoppedError(Exception):
     pass
 
 
-class BackgroundArchivingControl(object):
+class BackgroundArchivingControl:
     """
     Control for background archiving
 

@@ -4,7 +4,7 @@ Post-processor for handling view call responses
 """
 
 
-class PostProcessor(object):
+class PostProcessor:
     """
     Post process view calls
     """

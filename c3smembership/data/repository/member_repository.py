@@ -14,7 +14,7 @@ from c3smembership.data.model.base import DBSession
 from c3smembership.data.model.base.c3smember import C3sMember
 
 
-class MemberRepository(object):
+class MemberRepository:
     """
     Repository for members.
     """

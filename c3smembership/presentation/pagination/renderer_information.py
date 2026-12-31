@@ -4,7 +4,7 @@ Provides a class to hand over pagination information to renderers.
 """
 
 
-class RendererInformation(object):
+class RendererInformation:
     """
     Provides pagination information for renderers.
 

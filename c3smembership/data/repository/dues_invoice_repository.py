@@ -26,7 +26,7 @@ from c3smembership.data.model.base.dues import Dues
 from c3smembership.data.model.base.dues_invoice import DuesInvoice
 
 
-class DuesInvoiceRepository(object):
+class DuesInvoiceRepository:
     """
     Repository for operating with dues invoices
     """

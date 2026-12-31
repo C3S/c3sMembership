@@ -146,7 +146,7 @@ from pyramid.events import (
 )
 
 
-class IContentSizeProvider(object):
+class IContentSizeProvider:
     # pylint: disable=too-few-public-methods
     """
     Provides the content size for pagination.
@@ -204,7 +204,7 @@ def is_pagination_route(request):
         and request.matched_route.name in request.registry.pagination
 
 
-class PaginationContextFoundSubscriber(object):
+class PaginationContextFoundSubscriber:
     # pylint: disable=too-few-public-methods
     """
     Instances of this class can be used as subscribers to the
@@ -235,7 +235,7 @@ class PaginationContextFoundSubscriber(object):
                     request.route_url(request.matched_route.name))
 
 
-class PaginationBeforeRenderSubscriber(object):
+class PaginationBeforeRenderSubscriber:
     # pylint: disable=too-few-public-methods
     """
     Instances of this class can be used as subscribers to the

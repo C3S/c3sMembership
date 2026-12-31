@@ -6,7 +6,7 @@ import subprocess
 import re
 
 
-class GitTools(object):
+class GitTools:
     """Provides methods to access git information."""
 
     github_remote_regex = '(?P<protocol>(http(s)?|git|ssh|ftp(s)?|rsync))' + \

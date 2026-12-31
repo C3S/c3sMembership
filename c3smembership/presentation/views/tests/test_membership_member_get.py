@@ -6,7 +6,7 @@ from pyramid import testing
 from c3smembership.presentation.views.membership_member_get import get_member
 
 
-class MemberInformationDummy(object):
+class MemberInformationDummy:
 
     def __init__(self, result):
         self.__result = result
@@ -16,7 +16,7 @@ class MemberInformationDummy(object):
         return self.__result
 
 
-class MemberDummy(object):
+class MemberDummy:
 
     def __init__(self, id, firstname, lastname):
         self.id = id

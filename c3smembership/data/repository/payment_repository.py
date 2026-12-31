@@ -11,7 +11,7 @@ from c3smembership.data.model.base import DBSession
 
 
 # pylint: disable=too-few-public-methods
-class PaymentRepository(object):
+class PaymentRepository:
     """
     Repository for accessing payments.
     """

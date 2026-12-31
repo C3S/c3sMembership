@@ -4,7 +4,7 @@ Utilities for storing pagination settings.
 """
 
 
-class ISortingWriter(object):
+class ISortingWriter:
     # pylint: disable=too-few-public-methods
     """
     Writes sorting attributes.
@@ -53,7 +53,7 @@ class CookieSortingWriter(ISortingWriter):
             value=str(sorting.sort_property))
 
 
-class IPagingRequestWriter(object):
+class IPagingRequestWriter:
     # pylint: disable=too-few-public-methods
     """
     Writes paging request attributes.
@@ -103,7 +103,7 @@ class CookiePagingRequestWriter(IPagingRequestWriter):
             value=str(paging_request.page_size))
 
 
-class IPaginationRequestWriter(object):
+class IPaginationRequestWriter:
     # pylint: disable=too-few-public-methods
     """
     Writes pagination request information.
@@ -120,7 +120,7 @@ class IPaginationRequestWriter(object):
         raise NotImplementedError()
 
 
-class DefaultPaginationRequestWriter(object):
+class DefaultPaginationRequestWriter:
     # pylint: disable=too-few-public-methods
     """
     Writes pagination request information.

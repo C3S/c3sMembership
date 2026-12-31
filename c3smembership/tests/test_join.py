@@ -38,7 +38,7 @@ def encrypt_with_gnupg_dummy(data, keyid):
     return data
 
 
-class DummyCallable(object):
+class DummyCallable:
     """
     Dummy callable collecting all calls
     """
@@ -70,7 +70,7 @@ class DummyCallable(object):
         return self._kwargs
 
 
-class DummyDate(object):
+class DummyDate:
     """
     Dummy for date
     """

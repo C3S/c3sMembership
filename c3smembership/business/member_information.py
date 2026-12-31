@@ -4,7 +4,7 @@ Provides member information.
 """
 
 
-class MemberInformation(object):
+class MemberInformation:
     """
     Provides member information.
     """

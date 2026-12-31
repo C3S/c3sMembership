@@ -125,7 +125,7 @@ class TestViews(unittest.TestCase):
         self.config.add_route('join', '/')
         request = testing.DummyRequest()
 
-        class ShareInformationDummy(object):
+        class ShareInformationDummy:
 
             def __init__(self, share_count):
                 self.share_count = share_count

@@ -7,7 +7,7 @@ import os
 import shutil
 
 
-class DuesInvoiceArchiving(object):
+class DuesInvoiceArchiving:
     """
     Offers functionality to archive invoices.
     """

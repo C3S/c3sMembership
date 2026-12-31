@@ -6,7 +6,7 @@ Validation utilities for reading pagination settings from sources.
 import re
 
 
-class IValidator(object):
+class IValidator:
     # pylint: disable=too-few-public-methods
     """
     Interface for a validator callable.
@@ -64,7 +64,7 @@ class IntegerValidator(IValidator):
         return True
 
 
-class MinLengthValidator(object):
+class MinLengthValidator:
     # pylint: disable=too-few-public-methods
     """
     Validates that the value has a minimum length.
@@ -94,7 +94,7 @@ class MinLengthValidator(object):
         return len(value) >= self.__min_length
 
 
-class RegexValidator(object):
+class RegexValidator:
     # pylint: disable=too-few-public-methods
     """
     Validates that a value matched a specified regular expression.

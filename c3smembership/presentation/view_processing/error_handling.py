@@ -6,7 +6,7 @@ Error handler for Colander validation
 from pyramid.httpexceptions import HTTPFound
 
 
-class ErrorHandler(object):
+class ErrorHandler:
     """
     Handle validation errors
     """

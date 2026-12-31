@@ -7,7 +7,7 @@ from c3smembership.data.model.base.access_token import AccessToken
 import datetime
 
 
-class DateTimeMock(object):
+class DateTimeMock:
 
     def __init__(self, value):
         self._value = value

@@ -80,7 +80,7 @@ class ValidatorMock(IValidator):
         return self._calls == self._valid_call
 
 
-class CallCounter(object):
+class CallCounter:
     # pylint: disable=too-few-public-methods
     """
     Counts the number of times a call was executed.
@@ -189,7 +189,7 @@ class UrlCreatorFactoryMock(IUrlCreatorFactory):
         return UrlCreatorMock(self._url)
 
 
-class ResponseMock(object):
+class ResponseMock:
     # pylint: disable=too-few-public-methods
 
     def __init__(self):
@@ -207,14 +207,14 @@ class ResponseMock(object):
         return self.__call_count
 
 
-class RouteMock(object):
+class RouteMock:
     # pylint: disable=too-few-public-methods
 
     def __init__(self, route_name):
         self.name = route_name
 
 
-class ContextFoundEventMock(object):
+class ContextFoundEventMock:
     # pylint: disable=too-few-public-methods
 
     def __init__(self, request):
@@ -259,14 +259,14 @@ class PaginationRequestWriterMock(IPaginationRequestWriter):
         return self._call_count
 
 
-class RegistryMock(object):
+class RegistryMock:
     # pylint: disable=too-few-public-methods
 
     def __init__(self):
         self.pagination = {}
 
 
-class ConfigurationMock(object):
+class ConfigurationMock:
     # pylint: disable=too-few-public-methods
 
     def __init__(self):

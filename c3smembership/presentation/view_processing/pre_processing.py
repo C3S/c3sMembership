@@ -4,7 +4,7 @@ Pre-processor for handling view calls
 """
 
 
-class PreProcessor(object):
+class PreProcessor:
     """
     Pre process view calls
     """

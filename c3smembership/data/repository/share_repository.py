@@ -21,7 +21,7 @@ from c3smembership.data.model.base.c3smember import (
 )
 
 
-class ShareRepository(object):
+class ShareRepository:
     """
     Repository class for shares.
     """

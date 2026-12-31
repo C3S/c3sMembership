@@ -4,7 +4,7 @@ Pyramid application configuration.
 """
 
 
-class Configuration(object):
+class Configuration:
     """
     Base class for Pyramid configuration
     """

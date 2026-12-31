@@ -5,7 +5,7 @@ Provides share information.
 
 
 # pylint: disable=too-few-public-methods
-class ShareInformation(object):
+class ShareInformation:
     """
     Provides share statistics.
     """

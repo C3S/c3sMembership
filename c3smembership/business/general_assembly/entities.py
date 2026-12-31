@@ -4,7 +4,7 @@ General assembly business entities
 """
 
 
-class GeneralAssembly(object):
+class GeneralAssembly:
     """
     General assembly business entity
     """
@@ -36,7 +36,7 @@ class GeneralAssembly(object):
         self.invitation_text_de = invitation_text_de
 
 
-class GeneralAssemblyInvitation(object):
+class GeneralAssemblyInvitation:
     """
     Invitation of a member to a general assembly
 

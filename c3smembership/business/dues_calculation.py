@@ -8,7 +8,7 @@ from datetime import date
 from decimal import Decimal
 
 
-class DuesCalculation(object):
+class DuesCalculation:
     """
     The dues calculation for a specific member in a specific year
 
@@ -25,7 +25,7 @@ class DuesCalculation(object):
         self.code = code
 
 
-class DuesCalculator(object):
+class DuesCalculator:
     """
     Abstract dues calculator base class
     """
@@ -47,7 +47,7 @@ class DuesCalculator(object):
         raise NotImplementedError()
 
 
-class QuarterlyDuesCalculator(object):
+class QuarterlyDuesCalculator:
     """
     Calculator for quarterly dues for normal members
 

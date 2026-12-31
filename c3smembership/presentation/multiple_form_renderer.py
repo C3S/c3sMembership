@@ -6,7 +6,7 @@ Provides functionality to handle multiple forms on the same view.
 from deform import ValidationFailure
 
 
-class IFormValidationEvent(object):
+class IFormValidationEvent:
     # pylint: disable=too-few-public-methods
     """
     Specifies the interface of a python callable for successful form
@@ -53,7 +53,7 @@ class IFormValidationEvent(object):
         raise NotImplementedError()
 
 
-class MultipleFormRenderer(object):
+class MultipleFormRenderer:
     """
     MultipleFormRenderer enables rendering, validation and callbacks of
     multiple forms.

@@ -20,7 +20,7 @@ from c3smembership.presentation.views.general_assembly import (
 )
 
 
-class GeneralAssemblyDummy(object):
+class GeneralAssemblyDummy:
     """
     General assembly dummy class
     """

@@ -17,7 +17,7 @@ from c3smembership.data.model.general_assembly import GeneralAssemblyInvitation
 from c3smembership.data.repository.member_repository import MemberRepository
 
 
-class GeneralAssemblyRepository(object):
+class GeneralAssemblyRepository:
     """
     Repository for general assemblies.
     """

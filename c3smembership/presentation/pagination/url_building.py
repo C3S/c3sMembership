@@ -9,7 +9,7 @@ from .pagination import (
 )
 
 
-class IUrlCreator(object):
+class IUrlCreator:
     # pylint: disable=too-few-public-methods
     """
     Interface of the url creator callable.
@@ -69,7 +69,7 @@ class RequestUrlCreator(IUrlCreator):
         return self._request.route_url(self._route_name, **route_url_kwargs)
 
 
-class IUrlCreatorFactory(object):
+class IUrlCreatorFactory:
     # pylint: disable=too-few-public-methods
     """
     Factory to create instances of IUrlCreator. The factory is used to
@@ -124,7 +124,7 @@ class RequestUrlCreatorFactory(IUrlCreatorFactory):
             self._param_property_naming)
 
 
-class UrlBuilder(object):
+class UrlBuilder:
     """
     A builder for pagination URLs.
     """

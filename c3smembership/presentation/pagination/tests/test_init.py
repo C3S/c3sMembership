@@ -189,7 +189,7 @@ class PaginationContextFoundSubscriberTest(TestCase):
 
     def test_call_exception(self):
 
-        class ExceptionPaginationReader(object):
+        class ExceptionPaginationReader:
             # pylint: disable=too-few-public-methods
 
             def __init__(self, exception):

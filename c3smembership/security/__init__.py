@@ -109,7 +109,7 @@ def groupfinder(userid, request):
 
 
 # ### MAP GROUPS TO PERMISSIONS
-class Root(object):
+class Root:
     """
     This is the Security Root object,
     where groups are given certain permissions.
