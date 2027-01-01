@@ -16,3 +16,4 @@ consequences. See :ref:`adr-1` for how the records are used.
    adr-1-record-architecture-decisions
    adr-2-hexagonal-architecture-around-the-domain-model
    adr-3-entities-contain-their-own-rules
+   adr-4-layers-and-components
