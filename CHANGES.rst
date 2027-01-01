@@ -2,6 +2,8 @@ Next version
 ============
 
 
+- ADR-3: Entities Contain Their Own Rules is accepted.
+
 - ADR-2: Hexagonal Architecture Around the Domain Model is accepted.
 
 - Introduce architecture decision records (ADR).
